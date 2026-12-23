@@ -1,0 +1,73 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 526' width='800' height='526' role='img' font-family="Inter, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title>The seven steps of an upgrade: the service stops only at the sixth, the reload</title>
+<defs><marker id='p1D5BA8' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#1D5BA8'/></marker><marker id='pB04A08' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#B04A08'/></marker><marker id='p0F7560' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#0F7560'/></marker><marker id='pB4232C' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#B4232C'/></marker><marker id='p51617A' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#51617A'/></marker><marker id='p6741A5' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#6741A5'/></marker><linearGradient id='gBlu' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#4C93E6'/><stop offset='1' stop-color='#1D5BA8'/></linearGradient><linearGradient id='gBluS' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#A9CDF6'/><stop offset='1' stop-color='#6FAAEC'/></linearGradient><linearGradient id='gBluD' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#1B539B'/><stop offset='1' stop-color='#123B70'/></linearGradient><linearGradient id='gGri' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#8595AD'/><stop offset='1' stop-color='#4B5B74'/></linearGradient><linearGradient id='gVid' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F3F9FF'/><stop offset='1' stop-color='#BCD8F6'/></linearGradient><linearGradient id='gOro' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F8DE8B'/><stop offset='1' stop-color='#C99A28'/></linearGradient><linearGradient id='gAra' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F29A4A'/><stop offset='1' stop-color='#CF5F12'/></linearGradient><linearGradient id='gVer' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2FB395'/><stop offset='1' stop-color='#0F7560'/></linearGradient><linearGradient id='gRos' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#E5616A'/><stop offset='1' stop-color='#B4232C'/></linearGradient><linearGradient id='gNub' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#D5E4F5'/></linearGradient><linearGradient id='gCar' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#FFFFFF'/></linearGradient><linearGradient id='gFon' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F6F9FD'/><stop offset='1' stop-color='#ECF2F9'/></linearGradient><linearGradient id='gPla' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#DCE8F4'/></linearGradient><linearGradient id='lucido' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#000' stop-opacity='.22'/><stop offset='.35' stop-color='#fff' stop-opacity='.42'/><stop offset='1' stop-color='#000' stop-opacity='.24'/></linearGradient></defs>
+<rect width='800' height='526' rx='18' fill='url(#gFon)'/>
+<rect x='16' y='16' width='548' height='294' rx='16' fill='#DFF4EE' stroke='none' stroke-width='1.5' opacity='0.75'/>
+<rect x='564' y='16' width='220' height='294' rx='16' fill='#FCE8E8' stroke='none' stroke-width='1.5'/>
+<text x='36' y='44' font-size='16' fill='#0F7560' text-anchor='start' font-weight='700'>the network is working: you can still go back</text>
+<text x='676' y='44' font-size='15' fill='#B4232C' text-anchor='middle' font-weight='700'>the service stops here</text>
+<path d='M70 116L730 116' fill='none' stroke='#5B6B82' stroke-width='20' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M70 116L730 116' fill='none' stroke='#fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='10 10'/>
+<circle cx='70' cy='116' r='31' fill='#fff'/>
+<circle cx='71' cy='119' r='26' fill='#17304F' opacity='.14'/><circle cx='70' cy='116' r='26' fill='url(#gBlu)'/><g transform='translate(54.4 100.4) scale(1.3)'><path d='M9 6h11.500M9 12h11.500M9 18h11.500M4 6h.8M4 12h.8M4 18h.8' fill='none' stroke='#fff' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/></g>
+<circle cx='46' cy='91' r='12' fill='url(#gGri)'/><text x='46' y='96.8' font-size='16' fill='#fff' text-anchor='middle' font-weight='700'>1</text>
+<text x='70' y='170' font-size='16' fill='#14263D' text-anchor='middle' font-weight='700'>version</text>
+<text x='70' y='192' font-size='14' fill='#51617A' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">show version</text>
+<circle cx='180' cy='116' r='31' fill='#fff'/>
+<circle cx='181' cy='119' r='26' fill='#17304F' opacity='.14'/><circle cx='180' cy='116' r='26' fill='url(#gBlu)'/><g transform='translate(164.4 100.4) scale(1.3)'><path d='M12 6.5C9 4.5 6 4.3 3 5.3v14c3-1 6-.8 9 1.2c3-2 6-2.2 9-1.2v-14c-3-1-6-.8-9 1.2ZM12 6.5v14' fill='none' stroke='#fff' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/></g>
+<circle cx='156' cy='91' r='12' fill='url(#gGri)'/><text x='156' y='96.8' font-size='16' fill='#fff' text-anchor='middle' font-weight='700'>2</text>
+<text x='180' y='170' font-size='16' fill='#14263D' text-anchor='middle' font-weight='700'>space</text>
+<text x='180' y='192' font-size='14' fill='#51617A' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">dir flash:</text>
+<circle cx='290' cy='116' r='31' fill='#fff'/>
+<circle cx='291' cy='119' r='26' fill='#17304F' opacity='.14'/><circle cx='290' cy='116' r='26' fill='url(#gBlu)'/><g transform='translate(274.4 100.4) scale(1.3)'><path d='M3.500 8.500h11.500V21H3.500ZM8 8.500V3.500h12.500V16H15' fill='none' stroke='#fff' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/></g>
+<circle cx='266' cy='91' r='12' fill='url(#gGri)'/><text x='266' y='96.8' font-size='16' fill='#fff' text-anchor='middle' font-weight='700'>3</text>
+<text x='290' y='170' font-size='16' fill='#14263D' text-anchor='middle' font-weight='700'>copy</text>
+<text x='290' y='192' font-size='14' fill='#51617A' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">copy scp:</text>
+<text x='290' y='210' font-size='14' fill='#51617A' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">flash:</text>
+<circle cx='400' cy='116' r='31' fill='#fff'/>
+<circle cx='401' cy='119' r='26' fill='#17304F' opacity='.14'/><circle cx='400' cy='116' r='26' fill='url(#gBlu)'/><g transform='translate(384.4 100.4) scale(1.3)'><path d='M12 2.500l8 3v6.500c0 5-3.500 8-8 9.700C7.500 20 4 17 4 12V5.500Z' fill='none' stroke='#fff' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/></g>
+<circle cx='376' cy='91' r='12' fill='url(#gGri)'/><text x='376' y='96.8' font-size='16' fill='#fff' text-anchor='middle' font-weight='700'>4</text>
+<text x='400' y='170' font-size='16' fill='#14263D' text-anchor='middle' font-weight='700'>verify</text>
+<text x='400' y='192' font-size='14' fill='#51617A' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">verify /md5</text>
+<circle cx='510' cy='116' r='31' fill='#fff'/>
+<circle cx='511' cy='119' r='26' fill='#17304F' opacity='.14'/><circle cx='510' cy='116' r='26' fill='url(#gBlu)'/><g transform='translate(494.4 100.4) scale(1.3)'><path d='M4 20.5l1.2-4.7L16.4 4.6l3.5 3.5L8.7 19.3ZM14 7l3.5 3.5' fill='none' stroke='#fff' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/></g>
+<circle cx='486' cy='91' r='12' fill='url(#gGri)'/><text x='486' y='96.8' font-size='16' fill='#fff' text-anchor='middle' font-weight='700'>5</text>
+<text x='510' y='170' font-size='16' fill='#14263D' text-anchor='middle' font-weight='700'>boot</text>
+<text x='510' y='192' font-size='14' fill='#51617A' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">boot system</text>
+<text x='510' y='210' font-size='14' fill='#14263D' text-anchor='middle' font-weight='400'>and save</text>
+<circle cx='620' cy='116' r='31' fill='#fff'/>
+<circle cx='621' cy='119' r='26' fill='#17304F' opacity='.14'/><circle cx='620' cy='116' r='26' fill='url(#gRos)'/><g transform='translate(604.4 100.4) scale(1.3)'><path d='M13.500 2.500L5 13.500h6l-1 8L19 10h-6.500Z' fill='none' stroke='#fff' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/></g>
+<circle cx='596' cy='91' r='12' fill='url(#gGri)'/><text x='596' y='96.8' font-size='16' fill='#fff' text-anchor='middle' font-weight='700'>6</text>
+<text x='620' y='170' font-size='16' fill='#14263D' text-anchor='middle' font-weight='700'>reload</text>
+<text x='620' y='192' font-size='14' fill='#51617A' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">reload</text>
+<circle cx='730' cy='116' r='31' fill='#fff'/>
+<circle cx='731' cy='119' r='26' fill='#17304F' opacity='.14'/><circle cx='730' cy='116' r='26' fill='url(#gVer)'/><g transform='translate(714.4 100.4) scale(1.3)'><path d='M4.500 12.500l5 5L19.500 7' fill='none' stroke='#fff' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/></g>
+<circle cx='706' cy='91' r='12' fill='url(#gGri)'/><text x='706' y='96.8' font-size='16' fill='#fff' text-anchor='middle' font-weight='700'>7</text>
+<text x='730' y='170' font-size='16' fill='#14263D' text-anchor='middle' font-weight='700'>checks</text>
+<text x='730' y='192' font-size='14' fill='#51617A' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">show …</text>
+<path d='M565 20V306' fill='none' stroke='#B4232C' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='10 6'/>
+<path d='M400 202V222Q400 232 390 232H300Q290 232 290 226V220' fill='none' stroke='#B4232C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#pB4232C)'/>
+<text x='345' y='254' font-size='14' fill='#B4232C' text-anchor='middle' font-weight='700'>different hash:</text>
+<text x='345' y='272' font-size='14' fill='#B4232C' text-anchor='middle' font-weight='700'>delete and recopy</text>
+<path d='M730 202V244Q730 254 720 254H520Q510 254 510 244V222' fill='none' stroke='#B04A08' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#pB04A08)'/>
+<text x='676' y='274' font-size='14' fill='#B04A08' text-anchor='middle' font-weight='700'>not working: old image</text>
+<text x='676' y='292' font-size='14' fill='#B04A08' text-anchor='middle' font-weight='700'>first, then reload</text>
+<rect x='17' y='330' width='768' height='184' rx='16' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='16' y='326' width='768' height='184' rx='16' fill='#fff' stroke='#D5DFEB' stroke-width='1.5'/>
+<text x='36' y='354' font-size='16' fill='#14263D' text-anchor='start' font-weight='700'>Flash memory</text>
+<text x='764' y='354' font-size='14' fill='#51617A' text-anchor='end' font-weight='400'>bar to scale, 2.9 GB in total</text>
+<text x='36' y='397' font-size='15' fill='#14263D' text-anchor='start' font-weight='600'>after step 2</text>
+<rect x='200' y='370' width='560' height='42' rx='6' fill='#fff' stroke='#51617A' stroke-width='1.8'/>
+<rect x='200' y='370' width='20.3513' height='42' rx='4' fill='#AAB8CA' stroke='none' stroke-width='1.5'/>
+<rect x='220.351' y='370' width='136.009' height='42' rx='3' fill='url(#gBlu)' stroke='none' stroke-width='1.5'/>
+<text x='288.356' y='397' font-size='15' fill='#fff' text-anchor='middle' font-weight='700'>17.09.04a</text>
+<text x='558.18' y='397' font-size='15' fill='#51617A' text-anchor='middle' font-weight='400'>free</text>
+<text x='36' y='451' font-size='15' fill='#14263D' text-anchor='start' font-weight='600'>after step 3</text>
+<rect x='200' y='424' width='560' height='42' rx='6' fill='#fff' stroke='#51617A' stroke-width='1.8'/>
+<rect x='200' y='424' width='20.3513' height='42' rx='4' fill='#AAB8CA' stroke='none' stroke-width='1.5'/>
+<rect x='220.351' y='424' width='136.009' height='42' rx='3' fill='url(#gBlu)' stroke='none' stroke-width='1.5'/>
+<text x='288.356' y='451' font-size='15' fill='#fff' text-anchor='middle' font-weight='700'>17.09.04a</text>
+<rect x='356.36' y='424' width='143.478' height='42' rx='3' fill='url(#gAra)' stroke='none' stroke-width='1.5'/>
+<text x='428.1' y='451' font-size='15' fill='#fff' text-anchor='middle' font-weight='700'>17.12.04</text>
+<text x='629.919' y='451' font-size='15' fill='#51617A' text-anchor='middle' font-weight='400'>free</text>
+<text x='200' y='492' font-size='15' fill='#1D5BA8' text-anchor='start' font-weight='700'>The old image stays: it is your way back.</text>
+</svg>

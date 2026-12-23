@@ -1,0 +1,61 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 650' width='800' height='650' role='img' font-family="Inter, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title>Address blocks nested inside one another, from /0 to /26: each packet follows the smallest block that contains it</title>
+<defs><marker id='p1D5BA8' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#1D5BA8'/></marker><marker id='pB04A08' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#B04A08'/></marker><marker id='p0F7560' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#0F7560'/></marker><marker id='pB4232C' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#B4232C'/></marker><marker id='p51617A' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#51617A'/></marker><marker id='p6741A5' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#6741A5'/></marker><linearGradient id='gBlu' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#4C93E6'/><stop offset='1' stop-color='#1D5BA8'/></linearGradient><linearGradient id='gBluS' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#A9CDF6'/><stop offset='1' stop-color='#6FAAEC'/></linearGradient><linearGradient id='gBluD' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#1B539B'/><stop offset='1' stop-color='#123B70'/></linearGradient><linearGradient id='gGri' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#8595AD'/><stop offset='1' stop-color='#4B5B74'/></linearGradient><linearGradient id='gVid' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F3F9FF'/><stop offset='1' stop-color='#BCD8F6'/></linearGradient><linearGradient id='gOro' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F8DE8B'/><stop offset='1' stop-color='#C99A28'/></linearGradient><linearGradient id='gAra' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F29A4A'/><stop offset='1' stop-color='#CF5F12'/></linearGradient><linearGradient id='gVer' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2FB395'/><stop offset='1' stop-color='#0F7560'/></linearGradient><linearGradient id='gRos' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#E5616A'/><stop offset='1' stop-color='#B4232C'/></linearGradient><linearGradient id='gNub' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#D5E4F5'/></linearGradient><linearGradient id='gCar' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#FFFFFF'/></linearGradient><linearGradient id='gFon' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F6F9FD'/><stop offset='1' stop-color='#ECF2F9'/></linearGradient><linearGradient id='gPla' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#DCE8F4'/></linearGradient><linearGradient id='lucido' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#000' stop-opacity='.22'/><stop offset='.35' stop-color='#fff' stop-opacity='.42'/><stop offset='1' stop-color='#000' stop-opacity='.24'/></linearGradient></defs>
+<rect width='800' height='650' rx='18' fill='url(#gFon)'/>
+<path d='M42 164H614L636 192H20Z' fill='#DCE7F4' stroke='none' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' opacity='0.75'/>
+<path d='M58 252H598L620 280H36Z' fill='#DCE7F4' stroke='none' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' opacity='0.75'/>
+<path d='M74 340H582L604 368H52Z' fill='#DCE7F4' stroke='none' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' opacity='0.75'/>
+<path d='M90 428H566L588 456H68Z' fill='#DCE7F4' stroke='none' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' opacity='0.75'/>
+<path d='M106 516H410L432 544H84Z' fill='#DCE7F4' stroke='none' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' opacity='0.75'/>
+<rect x='21' y='108' width='760' height='60' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='20' y='104' width='760' height='60' rx='10' fill='#fff' stroke='#51617A' stroke-width='1.5'/>
+<text x='36' y='143' font-size='23' fill='#1D5BA8' text-anchor='start' font-weight='700'>/0</text>
+<text x='94' y='130' font-size='15' fill='#14263D' text-anchor='start' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">0.0.0.0/0</text>
+<text x='94' y='151' font-size='14' fill='#51617A' text-anchor='start' font-weight='400'>S* via 203.0.113.1</text>
+<rect x='21' y='196' width='616' height='60' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='20' y='192' width='616' height='60' rx='10' fill='#E6F0FB' stroke='#1D5BA8' stroke-width='1.5'/>
+<text x='36' y='231' font-size='23' fill='#1D5BA8' text-anchor='start' font-weight='700'>/8</text>
+<text x='94' y='218' font-size='15' fill='#14263D' text-anchor='start' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">10.0.0.0/8</text>
+<text x='94' y='239' font-size='14' fill='#51617A' text-anchor='start' font-weight='400'>D via 10.1.255.3</text>
+<rect x='37' y='284' width='584' height='60' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='36' y='280' width='584' height='60' rx='10' fill='#fff' stroke='#1D5BA8' stroke-width='1.5'/>
+<text x='52' y='319' font-size='23' fill='#1D5BA8' text-anchor='start' font-weight='700'>/16</text>
+<text x='110' y='306' font-size='15' fill='#14263D' text-anchor='start' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">10.1.0.0/16</text>
+<text x='110' y='327' font-size='14' fill='#51617A' text-anchor='start' font-weight='400'>S via 10.1.255.4</text>
+<rect x='53' y='372' width='552' height='60' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='52' y='368' width='552' height='60' rx='10' fill='#E6F0FB' stroke='#1D5BA8' stroke-width='1.5'/>
+<text x='68' y='407' font-size='23' fill='#1D5BA8' text-anchor='start' font-weight='700'>/22</text>
+<text x='126' y='394' font-size='15' fill='#14263D' text-anchor='start' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">10.1.4.0/22</text>
+<text x='126' y='415' font-size='14' fill='#51617A' text-anchor='start' font-weight='400'>O via 10.1.255.2</text>
+<rect x='69' y='460' width='520' height='60' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='68' y='456' width='520' height='60' rx='10' fill='#fff' stroke='#1D5BA8' stroke-width='1.5'/>
+<text x='84' y='495' font-size='23' fill='#1D5BA8' text-anchor='start' font-weight='700'>/24</text>
+<text x='142' y='482' font-size='15' fill='#14263D' text-anchor='start' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">10.1.5.0/24</text>
+<text x='142' y='503' font-size='14' fill='#51617A' text-anchor='start' font-weight='400'>O via 10.1.255.2</text>
+<rect x='85' y='548' width='348' height='60' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='84' y='544' width='348' height='60' rx='10' fill='#E6F0FB' stroke='#1D5BA8' stroke-width='1.5'/>
+<text x='100' y='583' font-size='23' fill='#1D5BA8' text-anchor='start' font-weight='700'>/26</text>
+<text x='158' y='570' font-size='15' fill='#14263D' text-anchor='start' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">10.1.5.64/26</text>
+<text x='158' y='591' font-size='14' fill='#51617A' text-anchor='start' font-weight='400'>C on G0/0/2</text>
+<rect x='331.2' y='22' width='97.6' height='24' rx='12' fill='#B04A08' stroke='#B04A08' stroke-width='1.3'/><text x='380' y='39' font-size='15' fill='#fff' text-anchor='middle' font-weight='700'>10.1.5.70</text>
+<path d='M380 50L380 552' fill='none' stroke='#B04A08' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#pB04A08)'/>
+<circle cx='380' cy='134' r='6' fill='#B04A08' stroke='#fff' stroke-width='2'/>
+<circle cx='380' cy='222' r='6' fill='#B04A08' stroke='#fff' stroke-width='2'/>
+<circle cx='380' cy='310' r='6' fill='#B04A08' stroke='#fff' stroke-width='2'/>
+<circle cx='380' cy='398' r='6' fill='#B04A08' stroke='#fff' stroke-width='2'/>
+<circle cx='380' cy='486' r='6' fill='#B04A08' stroke='#fff' stroke-width='2'/>
+<rect x='338' y='564' width='84' height='24' rx='12' fill='#0F7560' stroke='#0F7560' stroke-width='1.3'/><text x='380' y='581' font-size='15' fill='#fff' text-anchor='middle' font-weight='700'>✓ wins</text>
+<rect x='459' y='22' width='106' height='24' rx='12' fill='#B04A08' stroke='#B04A08' stroke-width='1.3'/><text x='512' y='39' font-size='15' fill='#fff' text-anchor='middle' font-weight='700'>10.1.5.200</text>
+<path d='M512 50L512 464' fill='none' stroke='#B04A08' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='9 6' marker-end='url(#pB04A08)'/>
+<circle cx='512' cy='134' r='6' fill='#B04A08' stroke='#fff' stroke-width='2'/>
+<circle cx='512' cy='222' r='6' fill='#B04A08' stroke='#fff' stroke-width='2'/>
+<circle cx='512' cy='310' r='6' fill='#B04A08' stroke='#fff' stroke-width='2'/>
+<circle cx='512' cy='398' r='6' fill='#B04A08' stroke='#fff' stroke-width='2'/>
+<rect x='470' y='476' width='84' height='24' rx='12' fill='#0F7560' stroke='#0F7560' stroke-width='1.3'/><text x='512' y='493' font-size='15' fill='#fff' text-anchor='middle' font-weight='700'>✓ wins</text>
+<rect x='655' y='22' width='106' height='24' rx='12' fill='#B04A08' stroke='#B04A08' stroke-width='1.3'/><text x='708' y='39' font-size='15' fill='#fff' text-anchor='middle' font-weight='700'>172.16.1.1</text>
+<path d='M708 50L708 112' fill='none' stroke='#B04A08' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='2 7' marker-end='url(#pB04A08)'/>
+<rect x='666' y='124' width='84' height='24' rx='12' fill='#0F7560' stroke='#0F7560' stroke-width='1.3'/><text x='708' y='141' font-size='15' fill='#fff' text-anchor='middle' font-weight='700'>✓ wins</text>
+<text x='24' y='39' font-size='15' fill='#51617A' text-anchor='start' font-weight='600'>packet for…</text>
+<text x='452' y='571' font-size='14' fill='#51617A' text-anchor='start' font-weight='400'>.200 is not in the /26,</text>
+<text x='452' y='590' font-size='14' fill='#51617A' text-anchor='start' font-weight='400'>which is .64 to .127</text>
+<text x='708' y='218' font-size='14' fill='#51617A' text-anchor='middle' font-weight='400'>does not start</text>
+<text x='708' y='237' font-size='14' fill='#51617A' text-anchor='middle' font-weight='400'>with 10.</text>
+<path d='M708 290V522' fill='none' stroke='#1D5BA8' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#p1D5BA8)'/>
+<rect x='658' y='370' width='100' height='24' rx='12' fill='#fff' stroke='#1D5BA8' stroke-width='1.3'/><text x='708' y='387' font-size='15' fill='#1D5BA8' text-anchor='middle' font-weight='600'>longer</text>
+<rect x='646' y='398' width='124' height='24' rx='12' fill='#fff' stroke='#1D5BA8' stroke-width='1.3'/><text x='708' y='415' font-size='15' fill='#1D5BA8' text-anchor='middle' font-weight='600'>= more specific</text>
+<text x='400' y='632' font-size='14' fill='#51617A' text-anchor='middle' font-weight='400'>Each block is inside the one above. Widths are not to scale.</text>
+</svg>

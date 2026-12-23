@@ -1,0 +1,43 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 352' width='800' height='352' role='img' font-family="Inter, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title>A page from the study log with three sample rows</title>
+<defs><marker id='p1D5BA8' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#1D5BA8'/></marker><marker id='pB04A08' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#B04A08'/></marker><marker id='p0F7560' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#0F7560'/></marker><marker id='pB4232C' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#B4232C'/></marker><marker id='p51617A' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#51617A'/></marker><linearGradient id='gBlu' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#4C93E6'/><stop offset='1' stop-color='#1D5BA8'/></linearGradient><linearGradient id='gBluS' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#A9CDF6'/><stop offset='1' stop-color='#6FAAEC'/></linearGradient><linearGradient id='gBluD' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#1B539B'/><stop offset='1' stop-color='#123B70'/></linearGradient><linearGradient id='gGri' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#8595AD'/><stop offset='1' stop-color='#4B5B74'/></linearGradient><linearGradient id='gVid' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F3F9FF'/><stop offset='1' stop-color='#BCD8F6'/></linearGradient><linearGradient id='gOro' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F8DE8B'/><stop offset='1' stop-color='#C99A28'/></linearGradient><linearGradient id='gAra' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F29A4A'/><stop offset='1' stop-color='#CF5F12'/></linearGradient><linearGradient id='gVer' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2FB395'/><stop offset='1' stop-color='#0F7560'/></linearGradient><linearGradient id='gRos' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#E5616A'/><stop offset='1' stop-color='#B4232C'/></linearGradient><linearGradient id='gNub' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#D5E4F5'/></linearGradient><linearGradient id='gCar' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#FFFFFF'/></linearGradient><linearGradient id='gFon' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F6F9FD'/><stop offset='1' stop-color='#ECF2F9'/></linearGradient><linearGradient id='gPla' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#DCE8F4'/></linearGradient><linearGradient id='lucido' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#000' stop-opacity='.22'/><stop offset='.35' stop-color='#fff' stop-opacity='.42'/><stop offset='1' stop-color='#000' stop-opacity='.24'/></linearGradient></defs>
+<rect width='800' height='352' rx='18' fill='url(#gFon)'/>
+<rect x='23' y='25' width='757' height='312' rx='12' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.1'/>
+<rect x='20' y='20' width='760' height='312' rx='12' fill='#FFFDF6' stroke='#E4DABF' stroke-width='1.5'/>
+<path d='M72 21L72 331' fill='none' stroke='#EFB9B4' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='46' cy='62' r='8' fill='#E9EFF6' stroke='#CBD6E3'/>
+<circle cx='46' cy='176' r='8' fill='#E9EFF6' stroke='#CBD6E3'/>
+<circle cx='46' cy='290' r='8' fill='#E9EFF6' stroke='#CBD6E3'/>
+<text x='90' y='54' font-size='20' fill='#14263D' text-anchor='start' font-weight='700'>Study log</text>
+<rect x='82' y='72' width='686' height='32' rx='6' fill='#E6F0FB' stroke='none' stroke-width='1.5'/>
+<text x='90' y='93' font-size='15' fill='#1D5BA8' text-anchor='start' font-weight='700'>ID</text>
+<text x='188' y='93' font-size='15' fill='#1D5BA8' text-anchor='start' font-weight='700'>My answer</text>
+<text x='296' y='93' font-size='15' fill='#1D5BA8' text-anchor='start' font-weight='700'>How sure?</text>
+<text x='392' y='93' font-size='15' fill='#1D5BA8' text-anchor='start' font-weight='700'>Result</text>
+<text x='456' y='93' font-size='15' fill='#1D5BA8' text-anchor='start' font-weight='700'>Stuck / help</text>
+<text x='648' y='93' font-size='15' fill='#1D5BA8' text-anchor='start' font-weight='700'>New attempt</text>
+<path d='M82 176L768 176' fill='none' stroke='#DCE5EF' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='90' y='149' font-size='15' fill='#14263D' text-anchor='start' font-weight='600'>Q-L15-07</text>
+<text x='188' y='149' font-size='16' fill='#2A4FA0' text-anchor='start' font-weight='600'>C</text>
+<text x='296' y='149' font-size='15' fill='#2A4FA0' text-anchor='start' font-weight='400'>unsure</text>
+<circle cx='410' cy='144' r='15' fill='#fff' stroke='#B4232C' stroke-width='2'/>
+<text x='410' y='150' font-size='16' fill='#B4232C' text-anchor='middle' font-weight='700'>✗</text>
+<text x='456' y='140' font-size='15' fill='#2A4FA0' text-anchor='start' font-weight='400'>I did 255 − 240,</text><text x='456' y='159' font-size='15' fill='#2A4FA0' text-anchor='start' font-weight='400'>reread 15.6</text>
+<text x='648' y='149' font-size='15' fill='#2A4FA0' text-anchor='start' font-weight='600'>Mar 18 ✓</text>
+<path d='M82 242L768 242' fill='none' stroke='#DCE5EF' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='90' y='215' font-size='15' fill='#14263D' text-anchor='start' font-weight='600'>Q-L15-08</text>
+<text x='188' y='215' font-size='16' fill='#2A4FA0' text-anchor='start' font-weight='600'>A</text>
+<text x='296' y='215' font-size='15' fill='#2A4FA0' text-anchor='start' font-weight='400'>sure</text>
+<circle cx='410' cy='210' r='15' fill='#fff' stroke='#0F7560' stroke-width='2'/>
+<text x='410' y='216' font-size='16' fill='#0F7560' text-anchor='middle' font-weight='700'>✓</text>
+<text x='456' y='215' font-size='15' fill='#2A4FA0' text-anchor='start' font-weight='400'>—</text>
+<text x='648' y='215' font-size='15' fill='#2A4FA0' text-anchor='start' font-weight='600'>—</text>
+<path d='M82 308L768 308' fill='none' stroke='#DCE5EF' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='90' y='281' font-size='15' fill='#14263D' text-anchor='start' font-weight='600'>V-L15-04</text>
+<text x='188' y='281' font-size='16' fill='#2A4FA0' text-anchor='start' font-weight='600'>B, C</text>
+<text x='296' y='281' font-size='15' fill='#2A4FA0' text-anchor='start' font-weight='400'>guessing</text>
+<circle cx='410' cy='276' r='15' fill='#fff' stroke='#B04A08' stroke-width='2'/>
+<text x='410' y='282' font-size='16' fill='#B04A08' text-anchor='middle' font-weight='700'>½</text>
+<text x='456' y='281' font-size='15' fill='#2A4FA0' text-anchor='start' font-weight='400'>—</text>
+<text x='648' y='281' font-size='15' fill='#2A4FA0' text-anchor='start' font-weight='600'>—</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 418' width='800' height='418' role='img' font-family="Inter, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title>Lowercase b is a bit, uppercase B is a byte of eight bits: 11 MB/s is 88 Mbit/s</title>
+<defs><marker id='p1D5BA8' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#1D5BA8'/></marker><marker id='pB04A08' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#B04A08'/></marker><marker id='p0F7560' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#0F7560'/></marker><marker id='pB4232C' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#B4232C'/></marker><marker id='p51617A' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#51617A'/></marker><linearGradient id='gBlu' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#4C93E6'/><stop offset='1' stop-color='#1D5BA8'/></linearGradient><linearGradient id='gBluS' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#A9CDF6'/><stop offset='1' stop-color='#6FAAEC'/></linearGradient><linearGradient id='gBluD' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#1B539B'/><stop offset='1' stop-color='#123B70'/></linearGradient><linearGradient id='gGri' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#8595AD'/><stop offset='1' stop-color='#4B5B74'/></linearGradient><linearGradient id='gVid' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F3F9FF'/><stop offset='1' stop-color='#BCD8F6'/></linearGradient><linearGradient id='gOro' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F8DE8B'/><stop offset='1' stop-color='#C99A28'/></linearGradient><linearGradient id='gAra' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F29A4A'/><stop offset='1' stop-color='#CF5F12'/></linearGradient><linearGradient id='gVer' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2FB395'/><stop offset='1' stop-color='#0F7560'/></linearGradient><linearGradient id='gRos' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#E5616A'/><stop offset='1' stop-color='#B4232C'/></linearGradient><linearGradient id='gNub' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#D5E4F5'/></linearGradient><linearGradient id='gCar' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#FFFFFF'/></linearGradient><linearGradient id='gFon' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F6F9FD'/><stop offset='1' stop-color='#ECF2F9'/></linearGradient><linearGradient id='gPla' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#DCE8F4'/></linearGradient><linearGradient id='lucido' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#000' stop-opacity='.22'/><stop offset='.35' stop-color='#fff' stop-opacity='.42'/><stop offset='1' stop-color='#000' stop-opacity='.24'/></linearGradient></defs>
+<rect width='800' height='418' rx='18' fill='url(#gFon)'/>
+<rect x='21' y='24' width='270' height='170' rx='16' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='20' y='20' width='270' height='170' rx='16' fill='#fff' stroke='#D5DFEB' stroke-width='1.5'/>
+<rect x='307' y='24' width='474' height='170' rx='16' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='306' y='20' width='474' height='170' rx='16' fill='#fff' stroke='#D5DFEB' stroke-width='1.5'/>
+<text x='70' y='116' font-size='64' fill='#1D5BA8' text-anchor='middle' font-weight='700'>b</text>
+<text x='120' y='78' font-size='15' fill='#51617A' text-anchor='start' font-weight='400'>lowercase</text>
+<text x='120' y='104' font-size='20' fill='#14263D' text-anchor='start' font-weight='700'>1 bit</text>
+<rect x='122' y='122' width='32' height='32' rx='5' fill='url(#gBlu)' stroke='none' stroke-width='1.5'/>
+<text x='356' y='116' font-size='64' fill='#B04A08' text-anchor='middle' font-weight='700'>B</text>
+<text x='406' y='78' font-size='15' fill='#51617A' text-anchor='start' font-weight='400'>uppercase</text>
+<text x='406' y='104' font-size='20' fill='#14263D' text-anchor='start' font-weight='700'>1 byte = 8 bits</text>
+<rect x='404' y='116' width='292' height='46' rx='9' fill='#FDEEDF' stroke='#B04A08' stroke-width='2'/>
+<rect x='412' y='123' width='32' height='32' rx='5' fill='url(#gBlu)' stroke='none' stroke-width='1.5'/>
+<rect x='447' y='123' width='32' height='32' rx='5' fill='url(#gBlu)' stroke='none' stroke-width='1.5'/>
+<rect x='482' y='123' width='32' height='32' rx='5' fill='url(#gBlu)' stroke='none' stroke-width='1.5'/>
+<rect x='517' y='123' width='32' height='32' rx='5' fill='url(#gBlu)' stroke='none' stroke-width='1.5'/>
+<rect x='552' y='123' width='32' height='32' rx='5' fill='url(#gBlu)' stroke='none' stroke-width='1.5'/>
+<rect x='587' y='123' width='32' height='32' rx='5' fill='url(#gBlu)' stroke='none' stroke-width='1.5'/>
+<rect x='622' y='123' width='32' height='32' rx='5' fill='url(#gBlu)' stroke='none' stroke-width='1.5'/>
+<rect x='657' y='123' width='32' height='32' rx='5' fill='url(#gBlu)' stroke='none' stroke-width='1.5'/>
+<rect x='23' y='215' width='330' height='190' rx='12' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.12'/>
+<rect x='20' y='210' width='330' height='190' rx='12' fill='#fff' stroke='#51617A' stroke-width='1.5'/>
+<path d='M20 238V222A12 12 0 0 1 32 210H338A12 12 0 0 1 350 222V238Z' fill='url(#gGri)' stroke='none' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='36' y='230' font-size='14' fill='#fff' text-anchor='start' font-weight='600'>Download</text>
+<text x='44' y='274' font-size='15' fill='#14263D' text-anchor='start' font-weight='600'>Shop software update</text>
+<rect x='44' y='288' width='282' height='18' rx='9' fill='#EEF3F9' stroke='#D5DFEB' stroke-width='1.5'/>
+<rect x='44' y='288' width='176' height='18' rx='9' fill='url(#gVer)' stroke='none' stroke-width='1.5'/>
+<text x='185' y='356' font-size='34' fill='#B04A08' text-anchor='middle' font-weight='700'>11 MB/s</text>
+<text x='185' y='382' font-size='15' fill='#51617A' text-anchor='middle' font-weight='400'>megabytes per second</text>
+<path d='M364 286L452 286' fill='none' stroke='#1D5BA8' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#p1D5BA8)'/>
+<rect x='379' y='250' width='58' height='24' rx='12' fill='#1D5BA8' stroke='#1D5BA8' stroke-width='1.3'/><text x='408' y='267' font-size='16' fill='#fff' text-anchor='middle' font-weight='600'>× 8</text>
+<path d='M452 330L366 330' fill='none' stroke='#B04A08' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='9 7' marker-end='url(#pB04A08)'/>
+<rect x='379' y='344' width='58' height='24' rx='12' fill='#B04A08' stroke='#B04A08' stroke-width='1.3'/><text x='408' y='361' font-size='16' fill='#fff' text-anchor='middle' font-weight='600'>÷ 8</text>
+<rect x='467' y='214' width='314' height='190' rx='14' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='466' y='210' width='314' height='190' rx='14' fill='#fff' stroke='#D5DFEB' stroke-width='1.5'/>
+<path d='M531.0 340.0A92 92 0 0 1 715.0 340.0' fill='none' stroke='#DCE5EF' stroke-width='16' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M531.0 340.0A92 92 0 0 1 708.5 306.1' fill='none' stroke='#1D5BA8' stroke-width='16' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='531' y='364' font-size='14' fill='#51617A' text-anchor='middle' font-weight='400'>0</text>
+<text x='715' y='364' font-size='14' fill='#51617A' text-anchor='middle' font-weight='400'>100</text>
+<path d='M689.9 313.5L623 340' fill='none' stroke='#14263D' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='623' cy='340' r='9' fill='#14263D'/>
+<text x='623' y='372' font-size='24' fill='#1D5BA8' text-anchor='middle' font-weight='700'>88 Mbit/s</text>
+<text x='623' y='392' font-size='14' fill='#51617A' text-anchor='middle' font-weight='400'>out of a maximum of 100</text>
+</svg>

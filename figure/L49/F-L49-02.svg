@@ -1,0 +1,161 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 638' width='800' height='638' role='img' font-family="Inter, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title>Floor plan of the garage: the signal drops past the brick wall and almost disappears behind the metal shelves</title>
+<defs><marker id='p1D5BA8' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#1D5BA8'/></marker><marker id='pB04A08' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#B04A08'/></marker><marker id='p0F7560' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#0F7560'/></marker><marker id='pB4232C' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#B4232C'/></marker><marker id='p51617A' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#51617A'/></marker><marker id='p6741A5' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#6741A5'/></marker><linearGradient id='gBlu' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#4C93E6'/><stop offset='1' stop-color='#1D5BA8'/></linearGradient><linearGradient id='gBluS' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#A9CDF6'/><stop offset='1' stop-color='#6FAAEC'/></linearGradient><linearGradient id='gBluD' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#1B539B'/><stop offset='1' stop-color='#123B70'/></linearGradient><linearGradient id='gGri' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#8595AD'/><stop offset='1' stop-color='#4B5B74'/></linearGradient><linearGradient id='gVid' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F3F9FF'/><stop offset='1' stop-color='#BCD8F6'/></linearGradient><linearGradient id='gOro' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F8DE8B'/><stop offset='1' stop-color='#C99A28'/></linearGradient><linearGradient id='gAra' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F29A4A'/><stop offset='1' stop-color='#CF5F12'/></linearGradient><linearGradient id='gVer' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2FB395'/><stop offset='1' stop-color='#0F7560'/></linearGradient><linearGradient id='gRos' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#E5616A'/><stop offset='1' stop-color='#B4232C'/></linearGradient><linearGradient id='gNub' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#D5E4F5'/></linearGradient><linearGradient id='gCar' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#FFFFFF'/></linearGradient><linearGradient id='gFon' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F6F9FD'/><stop offset='1' stop-color='#ECF2F9'/></linearGradient><linearGradient id='gPla' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#DCE8F4'/></linearGradient><linearGradient id='lucido' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#000' stop-opacity='.22'/><stop offset='.35' stop-color='#fff' stop-opacity='.42'/><stop offset='1' stop-color='#000' stop-opacity='.24'/></linearGradient></defs>
+<rect width='800' height='638' rx='18' fill='url(#gFon)'/>
+<defs><radialGradient id='calore' gradientUnits='userSpaceOnUse' cx='104' cy='170' r='690'><stop offset='0' stop-color='#4DBE95'/><stop offset='0.16' stop-color='#9AD8AE'/><stop offset='0.28' stop-color='#F8E68A'/><stop offset='0.42' stop-color='#F8CF72'/><stop offset='0.56' stop-color='#F4AE5C'/><stop offset='0.76' stop-color='#E98A62'/><stop offset='0.9' stop-color='#DE6460'/><stop offset='1' stop-color='#D5504F'/></radialGradient></defs>
+<rect x='20' y='40' width='760' height='282' fill='url(#calore)'/>
+<rect x='700' y='44' width='78' height='274' rx='0' fill='#5B2A33' stroke='none' stroke-width='1.5' opacity='0.22'/>
+<path d='M700 58L714 44' fill='none' stroke='#7F1D24' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M700 74L730 44' fill='none' stroke='#7F1D24' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M700 90L746 44' fill='none' stroke='#7F1D24' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M700 106L762 44' fill='none' stroke='#7F1D24' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M700 122L778 44' fill='none' stroke='#7F1D24' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M700 138L778 60' fill='none' stroke='#7F1D24' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M700 154L778 76' fill='none' stroke='#7F1D24' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M700 170L778 92' fill='none' stroke='#7F1D24' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M700 186L778 108' fill='none' stroke='#7F1D24' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M700 202L778 124' fill='none' stroke='#7F1D24' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M700 218L778 140' fill='none' stroke='#7F1D24' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M700 234L778 156' fill='none' stroke='#7F1D24' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M700 250L778 172' fill='none' stroke='#7F1D24' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M700 266L778 188' fill='none' stroke='#7F1D24' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M700 282L778 204' fill='none' stroke='#7F1D24' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M700 298L778 220' fill='none' stroke='#7F1D24' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M700 314L778 236' fill='none' stroke='#7F1D24' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M159.2 141.9A62 62 0 0 1 159.2 198.1' fill='none' stroke='#12407C' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M180.6 131.0A86 86 0 0 1 180.6 209.0' fill='none' stroke='#12407C' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M251.5 142.7A150 150 0 0 1 251.5 197.3' fill='none' stroke='#12407C' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M283.9 142.2A182 182 0 0 1 283.9 197.8' fill='none' stroke='#12407C' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M316.2 142.4A214 214 0 0 1 316.2 197.6' fill='none' stroke='#12407C' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M421.1 114.1A322 322 0 0 1 421.1 225.9' fill='none' stroke='#12407C' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M461.5 113.4A362 362 0 0 1 461.5 226.6' fill='none' stroke='#12407C' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='208' y='40' width='16' height='282' rx='0' fill='#B5523B' stroke='none' stroke-width='1.5'/>
+<path d='M208 52L224 52' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 64L224 64' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 76L224 76' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 88L224 88' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 100L224 100' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 112L224 112' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 124L224 124' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 136L224 136' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 148L224 148' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 160L224 160' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 172L224 172' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 184L224 184' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 196L224 196' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 208L224 208' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 220L224 220' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 232L224 232' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 244L224 244' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 256L224 256' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 268L224 268' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 280L224 280' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 292L224 292' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 304L224 304' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M208 316L224 316' fill='none' stroke='#F3D6CC' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M212 52L212 64' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M216 64L216 76' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M212 76L212 88' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M216 88L216 100' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M212 100L212 112' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M216 112L216 124' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M212 124L212 136' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M216 136L216 148' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M212 148L212 160' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M216 160L216 172' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M212 172L212 184' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M216 184L216 196' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M212 196L212 208' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M216 208L216 220' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M212 220L212 232' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M216 232L216 244' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M212 244L212 256' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M216 256L216 268' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M212 268L212 280' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M216 280L216 292' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M212 292L212 304' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M216 304L216 316' fill='none' stroke='#F3D6CC' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M374 40V206M374 270V322' fill='none' stroke='#14263D' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M374 270L412 236' fill='none' stroke='#14263D' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M20 322H780' fill='none' stroke='#14263D' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M224 322V438' fill='none' stroke='#14263D' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='560' y='86' width='30' height='200' rx='3' fill='url(#gGri)' stroke='none' stroke-width='1.5'/>
+<path d='M564 104H586M564 124H586M564 144H586M564 164H586M564 184H586M564 204H586M564 224H586M564 244H586M564 264H586M564 284H586' fill='none' stroke='#fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' opacity='0.75'/>
+<rect x='610' y='86' width='30' height='200' rx='3' fill='url(#gGri)' stroke='none' stroke-width='1.5'/>
+<path d='M614 104H636M614 124H636M614 144H636M614 164H636M614 184H636M614 204H636M614 224H636M614 244H636M614 264H636M614 284H636' fill='none' stroke='#fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' opacity='0.75'/>
+<rect x='660' y='86' width='30' height='200' rx='3' fill='url(#gGri)' stroke='none' stroke-width='1.5'/>
+<path d='M664 104H686M664 124H686M664 144H686M664 164H686M664 184H686M664 204H686M664 224H686M664 244H686M664 264H686M664 284H686' fill='none' stroke='#fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' opacity='0.75'/>
+<path d='M500 150L552 178' fill='none' stroke='#12407C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M552 178L506 212' fill='none' stroke='#12407C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='6 5'/>
+<path d='M517 209L506 212L512 201' fill='none' stroke='#12407C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='238' y='262' width='76' height='48' rx='6' fill='url(#gGri)' stroke='none' stroke-width='1.5'/>
+<rect x='244' y='269' width='46' height='34' rx='3' fill='#22344F' stroke='none' stroke-width='1.5'/>
+<path d='M252 292q5 -7 10 0t10 0t10 0M252 281q5 -7 10 0t10 0t10 0' fill='none' stroke='#F29A4A' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='303' cy='276' r='4' fill='#fff'/>
+<circle cx='303' cy='290' r='4' fill='#fff'/>
+<g transform='translate(104 170) scale(0.95)'><ellipse cx='0' cy='27' rx='34' ry='5' fill='#17304F' opacity='.13'/><rect x='-33' y='2' width='66' height='21' rx='8' fill='url(#gBlu)' stroke='none' stroke-width='1.5'/><path d='M-8 -2.6Q0 -9.0 8 -2.6' fill='none' stroke='#3E86DA' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M-15 -5.8Q0 -17.8 15 -5.8' fill='none' stroke='#3E86DA' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' opacity='0.75'/><path d='M-22 -8.9Q0 -26.5 22 -8.9' fill='none' stroke='#3E86DA' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' opacity='0.5'/><circle cx='-20' cy='12.5' r='2.4' fill='#7DF0C4'/><circle cx='-11' cy='12.5' r='2.4' fill='#fff'/><circle cx='-2' cy='12.5' r='2.4' fill='#fff'/></g>
+<text x='196' y='309' font-size='14' fill='#14263D' text-anchor='end' font-weight='600'>brick wall</text>
+<path d='M199 304L207 304' fill='none' stroke='#14263D' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='112' y='66' font-size='17' fill='#14263D' text-anchor='middle' font-weight='700'>office</text>
+<text x='298' y='66' font-size='17' fill='#14263D' text-anchor='middle' font-weight='700'>hallway</text>
+<text x='470' y='66' font-size='17' fill='#14263D' text-anchor='middle' font-weight='700'>storeroom</text>
+<text x='104' y='216' font-size='15' fill='#14263D' text-anchor='middle' font-weight='700'>test AP</text>
+<text x='236' y='253' font-size='14' fill='#14263D' text-anchor='start' font-weight='600'>microwave oven</text>
+<text x='625' y='66' font-size='14' fill='#14263D' text-anchor='middle' font-weight='700'>metal shelves:</text>
+<text x='625' y='306' font-size='14' fill='#14263D' text-anchor='middle' font-weight='700'>reflection, then shadow</text>
+<rect x='65' y='248' width='94' height='28' rx='14' fill='#fff' stroke='#14263D' stroke-width='1.8'/>
+<text x='122' y='267.5' font-size='14' fill='#14263D' text-anchor='middle' font-weight='700'>−42 dBm</text>
+<circle cx='76' cy='262' r='13' fill='url(#gBlu)'/><text x='76' y='267.8' font-size='16' fill='#fff' text-anchor='middle' font-weight='700'>1</text>
+<rect x='257' y='204' width='94' height='28' rx='14' fill='#fff' stroke='#14263D' stroke-width='1.8'/>
+<text x='314' y='223.5' font-size='14' fill='#14263D' text-anchor='middle' font-weight='700'>−63 dBm</text>
+<circle cx='268' cy='218' r='13' fill='url(#gBlu)'/><text x='268' y='223.8' font-size='16' fill='#fff' text-anchor='middle' font-weight='700'>2</text>
+<rect x='423' y='248' width='94' height='28' rx='14' fill='#fff' stroke='#14263D' stroke-width='1.8'/>
+<text x='480' y='267.5' font-size='14' fill='#14263D' text-anchor='middle' font-weight='700'>−74 dBm</text>
+<circle cx='434' cy='262' r='13' fill='url(#gBlu)'/><text x='434' y='267.8' font-size='16' fill='#fff' text-anchor='middle' font-weight='700'>3</text>
+<rect x='703' y='164' width='72' height='28' rx='14' fill='#fff' stroke='#14263D' stroke-width='1.8'/>
+<text x='739' y='183.5' font-size='14' fill='#14263D' text-anchor='middle' font-weight='700'>−84 dBm</text>
+<circle cx='739' cy='148' r='13' fill='url(#gBlu)'/><text x='739' y='153.8' font-size='16' fill='#fff' text-anchor='middle' font-weight='700'>4</text>
+<rect x='20' y='324' width='202' height='116' rx='0' fill='#fff' stroke='none' stroke-width='1.5'/>
+<rect x='226' y='324' width='554' height='116' rx='0' fill='#fff' stroke='none' stroke-width='1.5'/>
+<path d='M20 40H780V440H20Z' fill='none' stroke='#14263D' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M224 322V438M20 322H780' fill='none' stroke='#14263D' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='122' y='352' font-size='17' fill='#14263D' text-anchor='middle' font-weight='700'>waiting room</text>
+<text x='504' y='352' font-size='17' fill='#14263D' text-anchor='middle' font-weight='700'>area with the three lifts</text>
+<rect x='272' y='369' width='8' height='54' rx='2' fill='url(#gGri)' stroke='none' stroke-width='1.5'/><rect x='380' y='369' width='8' height='54' rx='2' fill='url(#gGri)' stroke='none' stroke-width='1.5'/><path d='M278 384H382M278 408H382' fill='none' stroke='#AAB8CA' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><rect x='290' y='377' width='80' height='38' rx='12' fill='url(#gBluS)' stroke='#1D5BA8' stroke-width='1.5'/><rect x='314' y='382' width='34' height='28' rx='5' fill='url(#gVid)' stroke='#1D5BA8' stroke-width='1'/>
+<rect x='446' y='369' width='8' height='54' rx='2' fill='url(#gGri)' stroke='none' stroke-width='1.5'/><rect x='554' y='369' width='8' height='54' rx='2' fill='url(#gGri)' stroke='none' stroke-width='1.5'/><path d='M452 384H556M452 408H556' fill='none' stroke='#AAB8CA' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><rect x='464' y='377' width='80' height='38' rx='12' fill='url(#gBluS)' stroke='#1D5BA8' stroke-width='1.5'/><rect x='488' y='382' width='34' height='28' rx='5' fill='url(#gVid)' stroke='#1D5BA8' stroke-width='1'/>
+<rect x='620' y='369' width='8' height='54' rx='2' fill='url(#gGri)' stroke='none' stroke-width='1.5'/><rect x='728' y='369' width='8' height='54' rx='2' fill='url(#gGri)' stroke='none' stroke-width='1.5'/><path d='M626 384H730M626 408H730' fill='none' stroke='#AAB8CA' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><rect x='638' y='377' width='80' height='38' rx='12' fill='url(#gBluS)' stroke='#1D5BA8' stroke-width='1.5'/><rect x='662' y='382' width='34' height='28' rx='5' fill='url(#gVid)' stroke='#1D5BA8' stroke-width='1'/>
+<g transform='translate(70 398) scale(0.75)'><ellipse cx='0' cy='27' rx='38' ry='5' fill='#17304F' opacity='.13'/><path d='M-27 26C-27 6 -14 -1 0 -1C14 -1 27 6 27 26Z' fill='url(#gBlu)' stroke='none' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><circle cx='0' cy='-14' r='13' fill='#F0C49B'/><path d='M-13.5 -14C-14 -32 14 -32 13.5 -14C8 -17 3 -20 0 -21C-4 -19 -9 -16 -13.5 -14Z' fill='#5A4334' stroke='none' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></g>
+<g transform='translate(122 398) scale(0.75)'><ellipse cx='0' cy='27' rx='38' ry='5' fill='#17304F' opacity='.13'/><path d='M-27 26C-27 6 -14 -1 0 -1C14 -1 27 6 27 26Z' fill='url(#gBlu)' stroke='none' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><circle cx='0' cy='-14' r='13' fill='#F0C49B'/><path d='M-13.5 -14C-14 -32 14 -32 13.5 -14C8 -17 3 -20 0 -21C-4 -19 -9 -16 -13.5 -14Z' fill='#5A4334' stroke='none' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></g>
+<g transform='translate(174 398) scale(0.75)'><ellipse cx='0' cy='27' rx='38' ry='5' fill='#17304F' opacity='.13'/><path d='M-27 26C-27 6 -14 -1 0 -1C14 -1 27 6 27 26Z' fill='url(#gBlu)' stroke='none' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><circle cx='0' cy='-14' r='13' fill='#F0C49B'/><path d='M-13.5 -14C-14 -32 14 -32 13.5 -14C8 -17 3 -20 0 -21C-4 -19 -9 -16 -13.5 -14Z' fill='#5A4334' stroke='none' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></g>
+<text x='400' y='28' font-size='15' fill='#51617A' text-anchor='middle' font-weight='600'>The garage seen from above, 2.4 GHz signal</text>
+<rect x='17' y='460' width='186' height='104' rx='12' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='16' y='456' width='186' height='104' rx='12' fill='#fff' stroke='#D5DFEB' stroke-width='1.5'/>
+<circle cx='38' cy='478' r='13' fill='url(#gBlu)'/><text x='38' y='483.8' font-size='16' fill='#fff' text-anchor='middle' font-weight='700'>1</text>
+<text x='58' y='483' font-size='14' fill='#14263D' text-anchor='start' font-weight='700'>office, 3 m from AP</text>
+<text x='32' y='514' font-size='14' fill='#51617A' text-anchor='start' font-weight='400'>2.4 GHz</text>
+<text x='186' y='514' font-size='16' fill='#14263D' text-anchor='end' font-weight='700'>−42 dBm</text>
+<text x='32' y='542' font-size='14' fill='#51617A' text-anchor='start' font-weight='400'>5 GHz</text>
+<text x='186' y='542' font-size='16' fill='#14263D' text-anchor='end' font-weight='600'>−48 dBm</text>
+<rect x='211' y='460' width='186' height='104' rx='12' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='210' y='456' width='186' height='104' rx='12' fill='#fff' stroke='#D5DFEB' stroke-width='1.5'/>
+<circle cx='232' cy='478' r='13' fill='url(#gBlu)'/><text x='232' y='483.8' font-size='16' fill='#fff' text-anchor='middle' font-weight='700'>2</text>
+<text x='252' y='483' font-size='14' fill='#14263D' text-anchor='start' font-weight='700'>past the wall</text>
+<text x='226' y='514' font-size='14' fill='#51617A' text-anchor='start' font-weight='400'>2.4 GHz</text>
+<text x='380' y='514' font-size='16' fill='#14263D' text-anchor='end' font-weight='700'>−63 dBm</text>
+<text x='226' y='542' font-size='14' fill='#51617A' text-anchor='start' font-weight='400'>5 GHz</text>
+<text x='380' y='542' font-size='16' fill='#14263D' text-anchor='end' font-weight='600'>−71 dBm</text>
+<rect x='405' y='460' width='186' height='104' rx='12' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='404' y='456' width='186' height='104' rx='12' fill='#fff' stroke='#D5DFEB' stroke-width='1.5'/>
+<circle cx='426' cy='478' r='13' fill='url(#gBlu)'/><text x='426' y='483.8' font-size='16' fill='#fff' text-anchor='middle' font-weight='700'>3</text>
+<text x='446' y='483' font-size='14' fill='#14263D' text-anchor='start' font-weight='700'>mid-storeroom</text>
+<text x='420' y='514' font-size='14' fill='#51617A' text-anchor='start' font-weight='400'>2.4 GHz</text>
+<text x='574' y='514' font-size='16' fill='#14263D' text-anchor='end' font-weight='700'>−74 dBm</text>
+<text x='420' y='542' font-size='14' fill='#51617A' text-anchor='start' font-weight='400'>5 GHz</text>
+<text x='574' y='542' font-size='16' fill='#14263D' text-anchor='end' font-weight='600'>−83 dBm</text>
+<rect x='599' y='460' width='186' height='104' rx='12' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='598' y='456' width='186' height='104' rx='12' fill='#fff' stroke='#D5DFEB' stroke-width='1.5'/>
+<circle cx='620' cy='478' r='13' fill='url(#gBlu)'/><text x='620' y='483.8' font-size='16' fill='#fff' text-anchor='middle' font-weight='700'>4</text>
+<text x='640' y='483' font-size='14' fill='#14263D' text-anchor='start' font-weight='700'>behind shelves</text>
+<text x='614' y='514' font-size='14' fill='#51617A' text-anchor='start' font-weight='400'>2.4 GHz</text>
+<text x='768' y='514' font-size='16' fill='#14263D' text-anchor='end' font-weight='700'>−84 dBm</text>
+<text x='614' y='542' font-size='14' fill='#51617A' text-anchor='start' font-weight='400'>5 GHz</text>
+<text x='768' y='542' font-size='16' fill='#14263D' text-anchor='end' font-weight='600'>−90 dBm</text>
+<rect x='17' y='580' width='768' height='46' rx='12' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='16' y='576' width='768' height='46' rx='12' fill='#B04A08' stroke='none' stroke-width='1.5'/><path d='M23 576.7H772A12 12 0 0 1 784 588V610A12 12 0 0 1 772 621.3H23Z' fill='#FDEEDF' stroke='#B04A08' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='38' y='604' font-size='15' fill='#14263D' text-anchor='start' font-weight='600'>At noon, near the door, the oven raises the 2.4 GHz noise from −95 to −70 dBm.</text>
+</svg>

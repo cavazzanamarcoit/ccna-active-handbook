@@ -1,0 +1,90 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 808' width='800' height='808' role='img' font-family="Inter, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title>Four levels of Cisco certifications: entry, associate, professional, expert, with the main exams</title>
+<defs><marker id='p1D5BA8' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#1D5BA8'/></marker><marker id='pB04A08' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#B04A08'/></marker><marker id='p0F7560' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#0F7560'/></marker><marker id='pB4232C' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#B4232C'/></marker><marker id='p51617A' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#51617A'/></marker><marker id='p6741A5' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#6741A5'/></marker><linearGradient id='gBlu' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#4C93E6'/><stop offset='1' stop-color='#1D5BA8'/></linearGradient><linearGradient id='gBluS' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#A9CDF6'/><stop offset='1' stop-color='#6FAAEC'/></linearGradient><linearGradient id='gBluD' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#1B539B'/><stop offset='1' stop-color='#123B70'/></linearGradient><linearGradient id='gGri' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#8595AD'/><stop offset='1' stop-color='#4B5B74'/></linearGradient><linearGradient id='gVid' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F3F9FF'/><stop offset='1' stop-color='#BCD8F6'/></linearGradient><linearGradient id='gOro' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F8DE8B'/><stop offset='1' stop-color='#C99A28'/></linearGradient><linearGradient id='gAra' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F29A4A'/><stop offset='1' stop-color='#CF5F12'/></linearGradient><linearGradient id='gVer' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2FB395'/><stop offset='1' stop-color='#0F7560'/></linearGradient><linearGradient id='gRos' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#E5616A'/><stop offset='1' stop-color='#B4232C'/></linearGradient><linearGradient id='gNub' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#D5E4F5'/></linearGradient><linearGradient id='gCar' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#FFFFFF'/></linearGradient><linearGradient id='gFon' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F6F9FD'/><stop offset='1' stop-color='#ECF2F9'/></linearGradient><linearGradient id='gPla' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#DCE8F4'/></linearGradient><linearGradient id='lucido' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#000' stop-opacity='.22'/><stop offset='.35' stop-color='#fff' stop-opacity='.42'/><stop offset='1' stop-color='#000' stop-opacity='.24'/></linearGradient></defs>
+<rect width='800' height='808' rx='18' fill='url(#gFon)'/>
+<text x='20' y='40' font-size='18' fill='#14263D' text-anchor='start' font-weight='700'>Cisco certifications, from the bottom up</text>
+<rect x='16' y='56' width='768' height='112' rx='14' fill='#EFE9FA' stroke='#6741A5' stroke-width='1.6'/>
+<text x='32' y='86' font-size='16' fill='#6741A5' text-anchor='start' font-weight='700'>expert</text>
+<text x='32' y='107' font-size='15' fill='#14263D' text-anchor='start' font-weight='600'>CCIE, CCDE</text>
+<rect x='16' y='186' width='768' height='246' rx='14' fill='#E6F0FB' stroke='#1D5BA8' stroke-width='1.6'/>
+<text x='32' y='216' font-size='16' fill='#1D5BA8' text-anchor='start' font-weight='700'>professional</text>
+<text x='32' y='237' font-size='15' fill='#14263D' text-anchor='start' font-weight='600'>CCNP</text>
+<rect x='16' y='476' width='768' height='128' rx='14' fill='#DFF4EE' stroke='#0F7560' stroke-width='1.6'/>
+<text x='32' y='506' font-size='16' fill='#0F7560' text-anchor='start' font-weight='700'>associate</text>
+<text x='32' y='527' font-size='15' fill='#14263D' text-anchor='start' font-weight='600'>CCNA</text>
+<rect x='16' y='634' width='768' height='84' rx='14' fill='#EEF3F9' stroke='#51617A' stroke-width='1.6'/>
+<text x='32' y='664' font-size='16' fill='#51617A' text-anchor='start' font-weight='700'>entry</text>
+<text x='32' y='685' font-size='15' fill='#14263D' text-anchor='start' font-weight='600'>CCST</text>
+<rect x='151' y='74' width='462' height='82' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='150' y='70' width='462' height='82' rx='10' fill='#fff' stroke='#6741A5' stroke-width='1.5'/>
+<text x='381' y='98' font-size='18' fill='#6741A5' text-anchor='middle' font-weight='700'>CCIE</text>
+<text x='381' y='120' font-size='15' fill='#14263D' text-anchor='middle' font-weight='400'>the core exam of your area</text><text x='381' y='140' font-size='15' fill='#14263D' text-anchor='middle' font-weight='400'>plus a one-day hands-on lab</text>
+<rect x='619' y='74' width='150' height='82' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='618' y='70' width='150' height='82' rx='10' fill='#fff' stroke='#6741A5' stroke-width='1.5'/>
+<text x='693' y='98' font-size='18' fill='#6741A5' text-anchor='middle' font-weight='700'>CCDE</text>
+<text x='693' y='120' font-size='15' fill='#14263D' text-anchor='middle' font-weight='400'>written 400-007</text><text x='693' y='140' font-size='15' fill='#14263D' text-anchor='middle' font-weight='400'>plus practical exam</text>
+<path d='M225 492V452M138 452H693M138 452V304Q138 294 148 294H693' fill='none' stroke='#1D5BA8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M225 452L225 424' fill='none' stroke='#1D5BA8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#p1D5BA8)'/>
+<path d='M225 294L225 274' fill='none' stroke='#1D5BA8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#p1D5BA8)'/>
+<path d='M381 452L381 424' fill='none' stroke='#1D5BA8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#p1D5BA8)'/>
+<path d='M381 294L381 274' fill='none' stroke='#1D5BA8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#p1D5BA8)'/>
+<path d='M537 452L537 424' fill='none' stroke='#1D5BA8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#p1D5BA8)'/>
+<path d='M537 294L537 274' fill='none' stroke='#1D5BA8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#p1D5BA8)'/>
+<path d='M693 452L693 424' fill='none' stroke='#1D5BA8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#p1D5BA8)'/>
+<path d='M693 294L693 274' fill='none' stroke='#1D5BA8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#p1D5BA8)'/>
+<rect x='151' y='200' width='150' height='76' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='150' y='196' width='150' height='76' rx='10' fill='#fff' stroke='#1D5BA8' stroke-width='1.5'/>
+<text x='225' y='228' font-size='16' fill='#1D5BA8' text-anchor='middle' font-weight='700'>Data Center</text>
+<text x='225' y='251' font-size='16' fill='#14263D' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">350-601</text>
+<rect x='307' y='200' width='150' height='76' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='306' y='196' width='150' height='76' rx='10' fill='#fff' stroke='#1D5BA8' stroke-width='1.5'/>
+<text x='381' y='228' font-size='16' fill='#1D5BA8' text-anchor='middle' font-weight='700'>Service Provider</text>
+<text x='381' y='251' font-size='16' fill='#14263D' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">350-501</text>
+<rect x='463' y='200' width='150' height='76' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='462' y='196' width='150' height='76' rx='10' fill='#fff' stroke='#1D5BA8' stroke-width='1.5'/>
+<text x='537' y='228' font-size='16' fill='#1D5BA8' text-anchor='middle' font-weight='700'>Collaboration</text>
+<text x='537' y='251' font-size='16' fill='#14263D' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">350-801</text>
+<rect x='619' y='200' width='150' height='76' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='618' y='196' width='150' height='76' rx='10' fill='#fff' stroke='#1D5BA8' stroke-width='1.5'/>
+<text x='693' y='221' font-size='16' fill='#1D5BA8' text-anchor='middle' font-weight='700'>Wireless</text>
+<text x='693' y='242' font-size='16' fill='#14263D' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">350-101</text>
+<text x='693' y='261' font-size='14' fill='#51617A' text-anchor='middle' font-weight='400'>WLCOR</text>
+<rect x='151' y='346' width='150' height='76' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='150' y='342' width='150' height='76' rx='10' fill='#fff' stroke='#1D5BA8' stroke-width='1.5'/>
+<text x='225' y='367' font-size='16' fill='#1D5BA8' text-anchor='middle' font-weight='700'>Enterprise</text>
+<text x='225' y='388' font-size='16' fill='#14263D' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">350-401</text>
+<text x='225' y='407' font-size='14' fill='#51617A' text-anchor='middle' font-weight='400'>ENCOR</text>
+<rect x='307' y='346' width='150' height='76' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='306' y='342' width='150' height='76' rx='10' fill='#fff' stroke='#1D5BA8' stroke-width='1.5'/>
+<text x='381' y='367' font-size='16' fill='#1D5BA8' text-anchor='middle' font-weight='700'>Security</text>
+<text x='381' y='388' font-size='16' fill='#14263D' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">350-701</text>
+<text x='381' y='407' font-size='14' fill='#51617A' text-anchor='middle' font-weight='400'>SCOR</text>
+<rect x='463' y='346' width='150' height='76' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='462' y='342' width='150' height='76' rx='10' fill='#fff' stroke='#1D5BA8' stroke-width='1.5'/>
+<text x='537' y='367' font-size='16' fill='#1D5BA8' text-anchor='middle' font-weight='700'>Automation</text>
+<text x='537' y='388' font-size='16' fill='#14263D' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">350-901</text>
+<text x='537' y='407' font-size='14' fill='#51617A' text-anchor='middle' font-weight='400'>AUTOCOR</text>
+<rect x='619' y='346' width='150' height='76' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='618' y='342' width='150' height='76' rx='10' fill='#fff' stroke='#1D5BA8' stroke-width='1.5'/>
+<text x='693' y='367' font-size='16' fill='#1D5BA8' text-anchor='middle' font-weight='700'>Cybersecurity</text>
+<text x='693' y='388' font-size='16' fill='#14263D' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">350-201</text>
+<text x='693' y='407' font-size='14' fill='#51617A' text-anchor='middle' font-weight='400'>CBRCOR · no CCIE</text>
+<text x='459' y='322' font-size='15' fill='#1D5BA8' text-anchor='middle' font-weight='600'>in every area: the core exam shown here, plus one concentration exam</text>
+<path d='M156 186V177H762V186' fill='none' stroke='#6741A5' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M381 177L381 157' fill='none' stroke='#6741A5' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#p6741A5)'/>
+<path d='M560 492L560 424' fill='none' stroke='#0F7560' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#p0F7560)'/>
+<path d='M716 492L716 424' fill='none' stroke='#0F7560' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#p0F7560)'/>
+<rect x='151' y='500' width='150' height='92' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='150' y='496' width='150' height='92' rx='10' fill='#FDEEDF' stroke='#B04A08' stroke-width='1.5'/>
+<text x='225' y='524' font-size='16' fill='#B04A08' text-anchor='middle' font-weight='700'>CCNA</text>
+<text x='225' y='547' font-size='16' fill='#14263D' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">200-301</text>
+<text x='225' y='570' font-size='15' fill='#B04A08' text-anchor='middle' font-weight='700'>you are here</text>
+<rect x='389' y='500' width='184' height='92' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='388' y='496' width='184' height='92' rx='10' fill='#fff' stroke='#0F7560' stroke-width='1.5'/>
+<text x='480' y='524' font-size='16' fill='#0F7560' text-anchor='middle' font-weight='700'>CCNA Automation</text>
+<text x='480' y='547' font-size='16' fill='#14263D' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">200-901</text>
+<text x='480' y='570' font-size='14' fill='#51617A' text-anchor='middle' font-weight='400'>CCNAAUTO</text>
+<rect x='585' y='500' width='184' height='92' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='584' y='496' width='184' height='92' rx='10' fill='#fff' stroke='#0F7560' stroke-width='1.5'/>
+<text x='676' y='524' font-size='16' fill='#0F7560' text-anchor='middle' font-weight='700'>CCNA Cybersecurity</text>
+<text x='676' y='547' font-size='16' fill='#14263D' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">200-201</text>
+<text x='676' y='570' font-size='14' fill='#51617A' text-anchor='middle' font-weight='400'>CCNACBR</text>
+<path d='M340 570C322 546 318 540 318 530A22 22 0 1 1 362 530C362 540 358 546 340 570Z' fill='url(#gAra)' stroke='#fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='340' cy='530' r='8.500' fill='#fff'/>
+<rect x='151' y='650' width='200' height='60' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='150' y='646' width='200' height='60' rx='10' fill='#fff' stroke='#51617A' stroke-width='1.5'/>
+<text x='250' y='671' font-size='16' fill='#14263D' text-anchor='middle' font-weight='700'>CCST Networking</text>
+<text x='250' y='693' font-size='16' fill='#14263D' text-anchor='middle' font-weight='600' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">100-150</text>
+<path d='M225 642L225 598' fill='none' stroke='#51617A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#p51617A)'/>
+<text x='372' y='672' font-size='15' fill='#14263D' text-anchor='start' font-weight='400'>For beginners: it is not required.</text><text x='372' y='694' font-size='15' fill='#14263D' text-anchor='start' font-weight='400'>Arrows are recommended paths, not requirements.</text>
+<rect x='17' y='738' width='768' height='58' rx='12' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='16' y='734' width='768' height='58' rx='12' fill='#51617A' stroke='none' stroke-width='1.5'/><path d='M23 734.7H772A12 12 0 0 1 784 746V780A12 12 0 0 1 772 791.3H23Z' fill='#fff' stroke='#D5DFEB' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/>
+<g transform='translate(33.6 748.6) scale(1.2)'><path d='M12 3a9 9 0 1 0 .01 0ZM12 7v5.200l3.500 2' fill='none' stroke='#51617A' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/></g>
+<text x='74' y='759' font-size='15' fill='#14263D' text-anchor='start' font-weight='600'>CCNA and CCNP: renew every 3 years, with credits or with an exam.</text>
+<text x='74' y='780' font-size='14' fill='#51617A' text-anchor='start' font-weight='400'>Facts as of December 22, 2026: check them on the official website.</text>
+</svg>

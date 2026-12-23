@@ -1,0 +1,47 @@
+name: Mistake in the handbook
+description: An explanation, a command, a figure, or a solution that does not add up
+title: "[Mistake] "
+labels: ["bug"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: Lesson and section, or the code of the item
+      placeholder: Lesson 15, section 15.4, or Q-L15-03
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: Where were you reading it?
+      options: [PDF, EPUB, Markdown on GitHub]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of the handbook
+      placeholder: "0.9.1"
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: What does it say?
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why is it wrong?
+      description: If you can, add a source or your own output with the device model and software version. Remove passwords and real data.
+    validations:
+      required: true
+  - type: checkboxes
+    id: exam
+    attributes:
+      label: Exam confidentiality
+      options:
+        - label: I am not reporting questions from the real exam
+          required: true

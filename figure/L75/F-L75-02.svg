@@ -1,0 +1,59 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 512' width='800' height='512' role='img' font-family="Inter, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title>Upload over 24 hours: on Wednesday it is at 19 Mbit/s from 8:00 to 12:54, when it is usually between 4 and 6; in the evening the backup is missing</title>
+<defs><marker id='p1D5BA8' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#1D5BA8'/></marker><marker id='pB04A08' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#B04A08'/></marker><marker id='p0F7560' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#0F7560'/></marker><marker id='pB4232C' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#B4232C'/></marker><marker id='p51617A' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#51617A'/></marker><marker id='p6741A5' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#6741A5'/></marker><linearGradient id='gBlu' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#4C93E6'/><stop offset='1' stop-color='#1D5BA8'/></linearGradient><linearGradient id='gBluS' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#A9CDF6'/><stop offset='1' stop-color='#6FAAEC'/></linearGradient><linearGradient id='gBluD' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#1B539B'/><stop offset='1' stop-color='#123B70'/></linearGradient><linearGradient id='gGri' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#8595AD'/><stop offset='1' stop-color='#4B5B74'/></linearGradient><linearGradient id='gVid' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F3F9FF'/><stop offset='1' stop-color='#BCD8F6'/></linearGradient><linearGradient id='gOro' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F8DE8B'/><stop offset='1' stop-color='#C99A28'/></linearGradient><linearGradient id='gAra' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F29A4A'/><stop offset='1' stop-color='#CF5F12'/></linearGradient><linearGradient id='gVer' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2FB395'/><stop offset='1' stop-color='#0F7560'/></linearGradient><linearGradient id='gRos' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#E5616A'/><stop offset='1' stop-color='#B4232C'/></linearGradient><linearGradient id='gNub' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#D5E4F5'/></linearGradient><linearGradient id='gCar' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#FFFFFF'/></linearGradient><linearGradient id='gFon' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F6F9FD'/><stop offset='1' stop-color='#ECF2F9'/></linearGradient><linearGradient id='gPla' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#DCE8F4'/></linearGradient><linearGradient id='lucido' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#000' stop-opacity='.22'/><stop offset='.35' stop-color='#fff' stop-opacity='.42'/><stop offset='1' stop-color='#000' stop-opacity='.24'/></linearGradient></defs>
+<rect width='800' height='512' rx='18' fill='url(#gFon)'/>
+<rect x='17' y='20' width='768' height='480' rx='16' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='16' y='16' width='768' height='480' rx='16' fill='#fff' stroke='#D5DFEB' stroke-width='1.5'/>
+<text x='36' y='48' font-size='17' fill='#14263D' text-anchor='start' font-weight='700'>The garage&#x27;s upload, in Mbit/s</text>
+<rect x='301.2' y='80' width='312.4' height='292' rx='0' fill='#EAF1FA' stroke='none' stroke-width='1.5'/>
+<path d='M74 372L755.6 372' fill='none' stroke='#51617A' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='62' y='377' font-size='15' fill='#51617A' text-anchor='end' font-weight='400'>0</text>
+<path d='M74 299L755.6 299' fill='none' stroke='#DCE5EF' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='62' y='304' font-size='15' fill='#51617A' text-anchor='end' font-weight='400'>5</text>
+<path d='M74 226L755.6 226' fill='none' stroke='#DCE5EF' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='62' y='231' font-size='15' fill='#51617A' text-anchor='end' font-weight='400'>10</text>
+<path d='M74 153L755.6 153' fill='none' stroke='#DCE5EF' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='62' y='158' font-size='15' fill='#51617A' text-anchor='end' font-weight='400'>15</text>
+<path d='M74 80L755.6 80' fill='none' stroke='#DCE5EF' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='62' y='85' font-size='15' fill='#51617A' text-anchor='end' font-weight='400'>20</text>
+<path d='M74 372L74 378' fill='none' stroke='#51617A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='74' y='396' font-size='15' fill='#51617A' text-anchor='middle' font-weight='400'>0</text>
+<path d='M187.6 372L187.6 378' fill='none' stroke='#51617A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='187.6' y='396' font-size='15' fill='#51617A' text-anchor='middle' font-weight='400'>4</text>
+<path d='M301.2 372L301.2 378' fill='none' stroke='#51617A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='301.2' y='396' font-size='15' fill='#51617A' text-anchor='middle' font-weight='400'>8</text>
+<path d='M414.8 372L414.8 378' fill='none' stroke='#51617A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='414.8' y='396' font-size='15' fill='#51617A' text-anchor='middle' font-weight='400'>12</text>
+<path d='M528.4 372L528.4 378' fill='none' stroke='#51617A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='528.4' y='396' font-size='15' fill='#51617A' text-anchor='middle' font-weight='400'>16</text>
+<path d='M642 372L642 378' fill='none' stroke='#51617A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='642' y='396' font-size='15' fill='#51617A' text-anchor='middle' font-weight='400'>20</text>
+<path d='M755.6 372L755.6 378' fill='none' stroke='#51617A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='755.6' y='396' font-size='15' fill='#51617A' text-anchor='middle' font-weight='400'>24</text>
+<text x='457.4' y='424' font-size='15' fill='#1D5BA8' text-anchor='middle' font-weight='600'>working hours, 8–19</text>
+<text x='755.6' y='424' font-size='15' fill='#51617A' text-anchor='end' font-weight='400'>hour</text>
+<path d='M301.2 406.0H613.6' fill='none' stroke='#1D5BA8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M642.0 372.0L642.0 85.8L741.4 85.8L744.2 372.0Z' fill='#E6EBF2' stroke='none' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M295.5 372.0L301.2 284.4L613.6 284.4L625.0 372.0Z' fill='#DDE5EF' stroke='none' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M74.0 358.9L289.8 358.9L301.2 284.4L613.6 284.4L625.0 339.9L639.2 339.9L642.0 85.8L741.4 85.8L744.2 358.9L755.6 358.9L755.6 371.3L738.6 371.3L735.7 103.4L647.7 103.4L644.8 363.2L622.1 363.2L607.9 313.6L306.9 313.6L295.5 371.3L74.0 371.3Z' fill='#C3CDDA' stroke='#8C9BB1' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M301.2 153L613.6 153' fill='none' stroke='#B4232C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='10 7'/>
+<path d='M74.0 366.2L299.8 366.2L301.2 94.6L440.4 94.6L441.8 299.0L460.2 293.2L485.8 303.4L514.2 294.6L545.4 304.8L579.5 296.1L607.9 301.9L619.3 360.3L755.6 366.2' fill='none' stroke='#B04A08' stroke-width='4.2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='448.88' y='123' font-size='15' fill='#B4232C' text-anchor='start' font-weight='700'>threshold 15 Mbit/s,</text><text x='448.88' y='143' font-size='15' fill='#B4232C' text-anchor='start' font-weight='700'>8–19</text>
+<text x='318.24' y='123.8' font-size='16' fill='#B04A08' text-anchor='start' font-weight='700'>Wednesday</text>
+<text x='318.24' y='183.66' font-size='15' fill='#B04A08' text-anchor='start' font-weight='400'>19 Mbit/s</text>
+<text x='318.24' y='202.64' font-size='15' fill='#B04A08' text-anchor='start' font-weight='400'>8:00 to 12:54</text>
+<text x='691.7' y='132.56' font-size='14' fill='#51617A' text-anchor='middle' font-weight='700'>usually:</text>
+<text x='691.7' y='151.54' font-size='14' fill='#51617A' text-anchor='middle' font-weight='400'>19 from 20:00</text>
+<text x='691.7' y='170.52' font-size='14' fill='#51617A' text-anchor='middle' font-weight='400'>to 23:30</text>
+<text x='454.56' y='249.36' font-size='15' fill='#51617A' text-anchor='start' font-weight='600'>baseline: from 4 to 6</text>
+<path d='M525.56 255.2V281.48' fill='none' stroke='#51617A' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='308.29999999999995' cy='94.60000000000002' r='6.500' fill='#fff' stroke='#B4232C' stroke-width='3'/>
+<path d='M301.3 94.60000000000002H270.0' fill='none' stroke='#B4232C' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='125.96' y='74.6' width='148' height='64' rx='10' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='124.96' y='70.6' width='148' height='64' rx='10' fill='#FCE8E8' stroke='#B4232C' stroke-width='1.5'/>
+<path d='M140.96 110.60000000000002C144.96 104.60000000000002 143.96 98.60000000000002 143.96 94.60000000000002C143.96 81.60000000000002 163.96 81.60000000000002 163.96 94.60000000000002C163.96 98.60000000000002 162.96 104.60000000000002 166.96 110.60000000000002Z' fill='#fff' stroke='#B4232C' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M150.96 115.60000000000002Q153.96 119.60000000000002 156.96 115.60000000000002' fill='none' stroke='#B4232C' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='178.96' y='97.6' font-size='16' fill='#B4232C' text-anchor='start' font-weight='700'>alert,</text>
+<text x='178.96' y='118.6' font-size='17' fill='#B4232C' text-anchor='start' font-weight='700'>8:15</text>
+<path d='M691.6999999999999 290.24V354.48' fill='none' stroke='#B04A08' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#pB04A08)'/>
+<text x='691.7' y='250.82' font-size='14' fill='#B04A08' text-anchor='middle' font-weight='700'>this time</text><text x='691.7' y='267.82' font-size='14' fill='#B04A08' text-anchor='middle' font-weight='700'>the backup</text><text x='691.7' y='284.82' font-size='14' fill='#B04A08' text-anchor='middle' font-weight='700'>is missing</text>
+<text x='400' y='470' font-size='15' fill='#14263D' text-anchor='middle' font-weight='600'>The same 19 is normal in the evening and abnormal in the morning: compare it with the usual value.</text>
+</svg>

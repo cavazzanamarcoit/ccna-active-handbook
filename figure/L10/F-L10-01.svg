@@ -1,0 +1,45 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 454' width='800' height='454' role='img' font-family="Inter, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title>Light bounces inside the fiber core; a bend that is too tight lets some of it escape</title>
+<defs><marker id='p1D5BA8' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#1D5BA8'/></marker><marker id='pB04A08' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#B04A08'/></marker><marker id='p0F7560' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#0F7560'/></marker><marker id='pB4232C' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#B4232C'/></marker><marker id='p51617A' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#51617A'/></marker><linearGradient id='gBlu' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#4C93E6'/><stop offset='1' stop-color='#1D5BA8'/></linearGradient><linearGradient id='gBluS' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#A9CDF6'/><stop offset='1' stop-color='#6FAAEC'/></linearGradient><linearGradient id='gBluD' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#1B539B'/><stop offset='1' stop-color='#123B70'/></linearGradient><linearGradient id='gGri' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#8595AD'/><stop offset='1' stop-color='#4B5B74'/></linearGradient><linearGradient id='gVid' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F3F9FF'/><stop offset='1' stop-color='#BCD8F6'/></linearGradient><linearGradient id='gOro' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F8DE8B'/><stop offset='1' stop-color='#C99A28'/></linearGradient><linearGradient id='gAra' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F29A4A'/><stop offset='1' stop-color='#CF5F12'/></linearGradient><linearGradient id='gVer' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2FB395'/><stop offset='1' stop-color='#0F7560'/></linearGradient><linearGradient id='gRos' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#E5616A'/><stop offset='1' stop-color='#B4232C'/></linearGradient><linearGradient id='gNub' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#D5E4F5'/></linearGradient><linearGradient id='gCar' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#FFFFFF'/></linearGradient><linearGradient id='gFon' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F6F9FD'/><stop offset='1' stop-color='#ECF2F9'/></linearGradient><linearGradient id='gPla' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#DCE8F4'/></linearGradient><linearGradient id='lucido' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#000' stop-opacity='.22'/><stop offset='.35' stop-color='#fff' stop-opacity='.42'/><stop offset='1' stop-color='#000' stop-opacity='.24'/></linearGradient></defs>
+<rect width='800' height='454' rx='18' fill='url(#gFon)'/>
+<rect x='17' y='20' width='500' height='226' rx='16' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='16' y='16' width='500' height='226' rx='16' fill='#fff' stroke='#D5DFEB' stroke-width='1.5'/>
+<rect x='531' y='20' width='254' height='226' rx='16' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='530' y='16' width='254' height='226' rx='16' fill='#fff' stroke='#D5DFEB' stroke-width='1.5'/>
+<text x='36' y='46' font-size='16' fill='#14263D' text-anchor='start' font-weight='700'>The fiber cut lengthwise</text>
+<text x='657' y='46' font-size='16' fill='#14263D' text-anchor='middle' font-weight='700'>Front view</text>
+<rect x='36' y='64' width='460' height='130' rx='4' fill='#8FA0B6' stroke='none' stroke-width='1.5'/>
+<rect x='36' y='78' width='460' height='102' rx='0' fill='#C5DBF2' stroke='none' stroke-width='1.5'/>
+<rect x='36' y='108' width='460' height='42' rx='0' fill='#FFF7DC' stroke='#E2B94A' stroke-width='1.5'/>
+<path d='M36 129L74 110L150 148L226 110L302 148L378 110L454 148L486 116' fill='none' stroke='#B04A08' stroke-width='4' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#pB04A08)'/>
+<text x='266' y='97' font-size='14' fill='#14263D' text-anchor='middle' font-weight='600'>cladding</text>
+<path d='M82 204V140' fill='none' stroke='#51617A' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='82' y='220' font-size='14' fill='#14263D' text-anchor='middle' font-weight='700'>core</text>
+<text x='320' y='220' font-size='15' fill='#B04A08' text-anchor='middle' font-weight='600'>total internal reflection: the light stays inside</text>
+<circle cx='610' cy='142' r='66' fill='#8FA0B6'/>
+<circle cx='610' cy='142' r='50' fill='#C5DBF2'/>
+<circle cx='610' cy='142' r='17' fill='#FFF3C4'/>
+<circle cx='610' cy='142' r='17' fill='none' stroke='#E2B94A' stroke-width='2'/>
+<path d='M615 134L684 91' fill='none' stroke='#51617A' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='690' y='96' font-size='14' fill='#14263D' text-anchor='start' font-weight='700'>core</text>
+<text x='690' y='114' font-size='14' fill='#51617A' text-anchor='start' font-weight='400'>9 or 50 µm</text>
+<path d='M646 142L684 137' fill='none' stroke='#51617A' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='690' y='142' font-size='14' fill='#14263D' text-anchor='start' font-weight='700'>cladding</text>
+<text x='690' y='160' font-size='14' fill='#51617A' text-anchor='start' font-weight='400'>125 µm</text>
+<path d='M660 176L684 187' fill='none' stroke='#51617A' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='690' y='192' font-size='14' fill='#14263D' text-anchor='start' font-weight='700'>coating</text>
+<rect x='17' y='262' width='377' height='152' rx='16' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='16' y='258' width='377' height='152' rx='16' fill='#DFF4EE' stroke='#0F7560' stroke-width='1.5'/>
+<text x='204' y='288' font-size='16' fill='#0F7560' text-anchor='middle' font-weight='700'>Gentle bend: the light follows the fiber</text>
+<path d='M46 384C136 384 136 326 204 326S276 384 363 384' fill='none' stroke='#8FA0B6' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M46 384C136 384 136 326 204 326S276 384 363 384' fill='none' stroke='#C5DBF2' stroke-width='21' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M46 384C136 384 136 326 204 326S276 384 363 384' fill='none' stroke='#FFF7DC' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M46 384C136 384 136 326 204 326S276 384 363 384' fill='none' stroke='#B04A08' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#pB04A08)'/>
+<rect x='408' y='262' width='377' height='152' rx='16' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='407' y='258' width='377' height='152' rx='16' fill='#FCE8E8' stroke='#B4232C' stroke-width='1.5'/>
+<text x='595' y='288' font-size='16' fill='#B4232C' text-anchor='middle' font-weight='700'>Bend too tight: some light is lost</text>
+<path d='M437 384H565Q591 384 591 358V346Q591 322 615 322H754' fill='none' stroke='#8FA0B6' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M437 384H565Q591 384 591 358V346Q591 322 615 322H754' fill='none' stroke='#C5DBF2' stroke-width='21' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M437 384H565Q591 384 591 358V346Q591 322 615 322H754' fill='none' stroke='#FFF7DC' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M437 384H565Q591 384 591 358V346Q591 322 615 322H754' fill='none' stroke='#B04A08' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#pB04A08)'/>
+<path d='M583 384L611 394' fill='none' stroke='#B4232C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='5 4' marker-end='url(#pB4232C)'/>
+<path d='M597 372L629 376' fill='none' stroke='#B4232C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='5 4' marker-end='url(#pB4232C)'/>
+<text x='639' y='384' font-size='14' fill='#B4232C' text-anchor='start' font-weight='700'>lost light</text>
+<text x='400' y='436' font-size='14' fill='#51617A' text-anchor='middle' font-weight='400'>µm = micrometer, one thousandth of a millimeter. Drawing not to scale.</text>
+</svg>

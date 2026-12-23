@@ -1,0 +1,81 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 364' width='800' height='364' role='img' font-family="Inter, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title>Writing 200 in binary by paying with banknotes from 128 to 1: the result is 11001000</title>
+<defs><marker id='p1D5BA8' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#1D5BA8'/></marker><marker id='pB04A08' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#B04A08'/></marker><marker id='p0F7560' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#0F7560'/></marker><marker id='pB4232C' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#B4232C'/></marker><marker id='p51617A' viewBox='0 0 12 12' refX='9.5' refY='6' markerWidth='14' markerHeight='14' markerUnits='userSpaceOnUse' orient='auto'><path d='M1 1L11 6L1 11L3.5 6Z' fill='#51617A'/></marker><linearGradient id='gBlu' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#4C93E6'/><stop offset='1' stop-color='#1D5BA8'/></linearGradient><linearGradient id='gBluS' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#A9CDF6'/><stop offset='1' stop-color='#6FAAEC'/></linearGradient><linearGradient id='gBluD' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#1B539B'/><stop offset='1' stop-color='#123B70'/></linearGradient><linearGradient id='gGri' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#8595AD'/><stop offset='1' stop-color='#4B5B74'/></linearGradient><linearGradient id='gVid' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F3F9FF'/><stop offset='1' stop-color='#BCD8F6'/></linearGradient><linearGradient id='gOro' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F8DE8B'/><stop offset='1' stop-color='#C99A28'/></linearGradient><linearGradient id='gAra' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F29A4A'/><stop offset='1' stop-color='#CF5F12'/></linearGradient><linearGradient id='gVer' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2FB395'/><stop offset='1' stop-color='#0F7560'/></linearGradient><linearGradient id='gRos' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#E5616A'/><stop offset='1' stop-color='#B4232C'/></linearGradient><linearGradient id='gNub' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#D5E4F5'/></linearGradient><linearGradient id='gCar' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#FFFFFF'/></linearGradient><linearGradient id='gFon' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F6F9FD'/><stop offset='1' stop-color='#ECF2F9'/></linearGradient><linearGradient id='gPla' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFFFF'/><stop offset='1' stop-color='#DCE8F4'/></linearGradient><linearGradient id='lucido' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#000' stop-opacity='.22'/><stop offset='.35' stop-color='#fff' stop-opacity='.42'/><stop offset='1' stop-color='#000' stop-opacity='.24'/></linearGradient></defs>
+<rect width='800' height='364' rx='18' fill='url(#gFon)'/>
+<rect x='315' y='26' width='170' height='24' rx='12' fill='#B04A08' stroke='#B04A08' stroke-width='1.3'/><text x='400' y='43' font-size='17' fill='#fff' text-anchor='middle' font-weight='600'>to pay: 200</text>
+<rect x='36' y='72' width='68' height='40' rx='5' fill='#fff' stroke='#0F7560' stroke-width='1.5'/>
+<rect x='33' y='75' width='68' height='40' rx='5' fill='#fff' stroke='#0F7560' stroke-width='1.5'/>
+<rect x='30' y='78' width='68' height='40' rx='5' fill='url(#gVer)' stroke='#0F7560' stroke-width='1.5'/>
+<text x='64' y='105' font-size='19' fill='#fff' text-anchor='middle' font-weight='700'>128</text>
+<rect x='23' y='138' width='84' height='116' rx='12' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='22' y='134' width='84' height='116' rx='12' fill='#DFF4EE' stroke='#0F7560' stroke-width='1.5'/>
+<text x='64' y='158' font-size='14' fill='#0F7560' text-anchor='middle' font-weight='600'>fits</text>
+<text x='64' y='200' font-size='34' fill='#0F7560' text-anchor='middle' font-weight='700' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">1</text>
+<text x='64' y='236' font-size='14' fill='#14263D' text-anchor='middle' font-weight='600'>72 left</text>
+<path d='M107 192H116' fill='none' stroke='#AAB8CA' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='132' y='72' width='68' height='40' rx='5' fill='#fff' stroke='#0F7560' stroke-width='1.5'/>
+<rect x='129' y='75' width='68' height='40' rx='5' fill='#fff' stroke='#0F7560' stroke-width='1.5'/>
+<rect x='126' y='78' width='68' height='40' rx='5' fill='url(#gVer)' stroke='#0F7560' stroke-width='1.5'/>
+<text x='160' y='105' font-size='19' fill='#fff' text-anchor='middle' font-weight='700'>64</text>
+<rect x='119' y='138' width='84' height='116' rx='12' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='118' y='134' width='84' height='116' rx='12' fill='#DFF4EE' stroke='#0F7560' stroke-width='1.5'/>
+<text x='160' y='158' font-size='14' fill='#0F7560' text-anchor='middle' font-weight='600'>fits</text>
+<text x='160' y='200' font-size='34' fill='#0F7560' text-anchor='middle' font-weight='700' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">1</text>
+<text x='160' y='236' font-size='14' fill='#14263D' text-anchor='middle' font-weight='600'>8 left</text>
+<path d='M203 192H212' fill='none' stroke='#AAB8CA' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='228' y='72' width='68' height='40' rx='5' fill='#fff' stroke='#AAB8CA' stroke-width='1.5'/>
+<rect x='225' y='75' width='68' height='40' rx='5' fill='#fff' stroke='#AAB8CA' stroke-width='1.5'/>
+<rect x='222' y='78' width='68' height='40' rx='5' fill='#E3E9F0' stroke='#AAB8CA' stroke-width='1.5'/>
+<text x='256' y='105' font-size='19' fill='#51617A' text-anchor='middle' font-weight='700'>32</text>
+<rect x='215' y='138' width='84' height='116' rx='12' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='214' y='134' width='84' height='116' rx='12' fill='#fff' stroke='#D5DFEB' stroke-width='1.5'/>
+<text x='256' y='158' font-size='14' fill='#51617A' text-anchor='middle' font-weight='600'>doesn&#x27;t fit</text>
+<text x='256' y='200' font-size='34' fill='#51617A' text-anchor='middle' font-weight='700' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">0</text>
+<text x='256' y='236' font-size='14' fill='#14263D' text-anchor='middle' font-weight='400'>8 left</text>
+<path d='M299 192H308' fill='none' stroke='#AAB8CA' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='324' y='72' width='68' height='40' rx='5' fill='#fff' stroke='#AAB8CA' stroke-width='1.5'/>
+<rect x='321' y='75' width='68' height='40' rx='5' fill='#fff' stroke='#AAB8CA' stroke-width='1.5'/>
+<rect x='318' y='78' width='68' height='40' rx='5' fill='#E3E9F0' stroke='#AAB8CA' stroke-width='1.5'/>
+<text x='352' y='105' font-size='19' fill='#51617A' text-anchor='middle' font-weight='700'>16</text>
+<rect x='311' y='138' width='84' height='116' rx='12' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='310' y='134' width='84' height='116' rx='12' fill='#fff' stroke='#D5DFEB' stroke-width='1.5'/>
+<text x='352' y='158' font-size='14' fill='#51617A' text-anchor='middle' font-weight='600'>doesn&#x27;t fit</text>
+<text x='352' y='200' font-size='34' fill='#51617A' text-anchor='middle' font-weight='700' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">0</text>
+<text x='352' y='236' font-size='14' fill='#14263D' text-anchor='middle' font-weight='400'>8 left</text>
+<path d='M395 192H404' fill='none' stroke='#AAB8CA' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='420' y='72' width='68' height='40' rx='5' fill='#fff' stroke='#0F7560' stroke-width='1.5'/>
+<rect x='417' y='75' width='68' height='40' rx='5' fill='#fff' stroke='#0F7560' stroke-width='1.5'/>
+<rect x='414' y='78' width='68' height='40' rx='5' fill='url(#gVer)' stroke='#0F7560' stroke-width='1.5'/>
+<text x='448' y='105' font-size='19' fill='#fff' text-anchor='middle' font-weight='700'>8</text>
+<rect x='407' y='138' width='84' height='116' rx='12' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='406' y='134' width='84' height='116' rx='12' fill='#DFF4EE' stroke='#0F7560' stroke-width='1.5'/>
+<text x='448' y='158' font-size='14' fill='#0F7560' text-anchor='middle' font-weight='600'>fits</text>
+<text x='448' y='200' font-size='34' fill='#0F7560' text-anchor='middle' font-weight='700' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">1</text>
+<text x='448' y='236' font-size='14' fill='#14263D' text-anchor='middle' font-weight='600'>0 left</text>
+<path d='M491 192H500' fill='none' stroke='#AAB8CA' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='516' y='72' width='68' height='40' rx='5' fill='#fff' stroke='#AAB8CA' stroke-width='1.5'/>
+<rect x='513' y='75' width='68' height='40' rx='5' fill='#fff' stroke='#AAB8CA' stroke-width='1.5'/>
+<rect x='510' y='78' width='68' height='40' rx='5' fill='#E3E9F0' stroke='#AAB8CA' stroke-width='1.5'/>
+<text x='544' y='105' font-size='19' fill='#51617A' text-anchor='middle' font-weight='700'>4</text>
+<rect x='503' y='138' width='84' height='116' rx='12' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='502' y='134' width='84' height='116' rx='12' fill='#fff' stroke='#D5DFEB' stroke-width='1.5'/>
+<text x='544' y='158' font-size='14' fill='#51617A' text-anchor='middle' font-weight='600'>doesn&#x27;t fit</text>
+<text x='544' y='200' font-size='34' fill='#51617A' text-anchor='middle' font-weight='700' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">0</text>
+<text x='544' y='236' font-size='14' fill='#14263D' text-anchor='middle' font-weight='400'>0 left</text>
+<path d='M587 192H596' fill='none' stroke='#AAB8CA' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='612' y='72' width='68' height='40' rx='5' fill='#fff' stroke='#AAB8CA' stroke-width='1.5'/>
+<rect x='609' y='75' width='68' height='40' rx='5' fill='#fff' stroke='#AAB8CA' stroke-width='1.5'/>
+<rect x='606' y='78' width='68' height='40' rx='5' fill='#E3E9F0' stroke='#AAB8CA' stroke-width='1.5'/>
+<text x='640' y='105' font-size='19' fill='#51617A' text-anchor='middle' font-weight='700'>2</text>
+<rect x='599' y='138' width='84' height='116' rx='12' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='598' y='134' width='84' height='116' rx='12' fill='#fff' stroke='#D5DFEB' stroke-width='1.5'/>
+<text x='640' y='158' font-size='14' fill='#51617A' text-anchor='middle' font-weight='600'>doesn&#x27;t fit</text>
+<text x='640' y='200' font-size='34' fill='#51617A' text-anchor='middle' font-weight='700' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">0</text>
+<text x='640' y='236' font-size='14' fill='#14263D' text-anchor='middle' font-weight='400'>0 left</text>
+<path d='M683 192H692' fill='none' stroke='#AAB8CA' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='708' y='72' width='68' height='40' rx='5' fill='#fff' stroke='#AAB8CA' stroke-width='1.5'/>
+<rect x='705' y='75' width='68' height='40' rx='5' fill='#fff' stroke='#AAB8CA' stroke-width='1.5'/>
+<rect x='702' y='78' width='68' height='40' rx='5' fill='#E3E9F0' stroke='#AAB8CA' stroke-width='1.5'/>
+<text x='736' y='105' font-size='19' fill='#51617A' text-anchor='middle' font-weight='700'>1</text>
+<rect x='695' y='138' width='84' height='116' rx='12' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='694' y='134' width='84' height='116' rx='12' fill='#fff' stroke='#D5DFEB' stroke-width='1.5'/>
+<text x='736' y='158' font-size='14' fill='#51617A' text-anchor='middle' font-weight='600'>doesn&#x27;t fit</text>
+<text x='736' y='200' font-size='34' fill='#51617A' text-anchor='middle' font-weight='700' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">0</text>
+<text x='736' y='236' font-size='14' fill='#14263D' text-anchor='middle' font-weight='400'>0 left</text>
+<rect x='21' y='274' width='760' height='76' rx='12' fill='#17304F' stroke='none' stroke-width='1.5' opacity='0.09'/><rect x='20' y='270' width='760' height='76' rx='12' fill='#E6F0FB' stroke='#1D5BA8' stroke-width='1.5'/>
+<text x='44' y='302' font-size='16' fill='#14263D' text-anchor='start' font-weight='600'>If it fits, write 1 and subtract. If not, write 0.</text>
+<text x='44' y='328' font-size='16' fill='#14263D' text-anchor='start' font-weight='400'>128 + 64 + 8 = 200</text>
+<text x='758' y='318' font-size='24' fill='#1D5BA8' text-anchor='end' font-weight='700' font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace">200 = 11001000</text>
+</svg>
