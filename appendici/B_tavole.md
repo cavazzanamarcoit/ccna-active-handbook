@@ -222,7 +222,7 @@ Explained in [14.3](../lezioni/L14_indirizzi_speciali.md#l14_3), [14.4](../lezio
 
 Single addresses: `0.0.0.0` “no address” (or, as `0.0.0.0/0`, “any destination”); `255.255.255.255` limited broadcast, which does not cross routers. Historical classes, which today you only need to recognize: A 1–126, B 128–191, C 192–223, D (multicast) 224–239, E 240–255 in the first octet ([14.6](../lezioni/L14_indirizzi_speciali.md#l14_6)).
 
-**IPv4 multicast addresses you will see in this book:** `224.0.0.5` all OSPF routers, `224.0.0.6` DR and BDR ([39.3](../lezioni/L39_ospf.md#l39_3), [40.3](../lezioni/L40_ospf_reti.md#l40_3)); `224.0.0.2` HSRP v1, `224.0.0.102` HSRP v2 and GLBP, `224.0.0.18` VRRP ([T-L42-04](../lezioni/L42_hsrp_vrrp.md#t-l42-04)).
+**IPv4 multicast addresses you will see in this book:** `224.0.0.5` all OSPF routers, `224.0.0.6` DR and BDR ([39.3](../lezioni/L39_ospf.md#l39_3), [40.3](../lezioni/L40_ospf_reti.md#l40_3)); `224.0.0.2` HSRP v1, `224.0.0.102` HSRP v2 and GLBP, `224.0.0.18` VRRP ([T-L42-05](../lezioni/L42_hsrp_vrrp.md#t-l42-05)).
 
 <a id="b_10"></a>
 
@@ -275,8 +275,8 @@ For ping, ICMPv6 uses Echo Request **128** and Echo Reply **129** ([21.2](../lez
 | VLANs | 0 and 4095 reserved; 1 default; 2–1001 normal; 1002–1005 reserved; 1006–4094 extended | [27.3](../lezioni/L27_vlan.md#l27_3), [T-L27-01](../lezioni/L27_vlan.md#t-l27-01) |
 | Numbered ACLs | standard 1–99 and 1300–1999; extended 100–199 and 2000–2699 | [55.4](../lezioni/L55_acl_standard.md#l55_4), [56.4](../lezioni/L56_acl_estese.md#l56_4) |
 | BGP ASNs | 1–64495 public (with a few reserved); 64496–64511 documentation; 64512–65534 private; 65535 reserved; above 65535, 32-bit ASNs | [70.2](../lezioni/L70_bgp.md#l70_2), [T-L70-01](../lezioni/L70_bgp.md#t-l70-01) |
-| FHRP virtual MAC addresses | HSRP v1 `0000.0c07.acXX`, v2 `0000.0c9f.fXXX`; VRRP `0000.5e00.01XX`; GLBP `0007.b400.XXYY` | [T-L42-04](../lezioni/L42_hsrp_vrrp.md#t-l42-04) |
-| FHRP timers | HSRP hello 3 s, hold 10 s; VRRP advertisement every 1 s; default priority 100 (in HSRP you choose from 1 to 255) | [T-L42-04](../lezioni/L42_hsrp_vrrp.md#t-l42-04) |
+| FHRP virtual MAC addresses | HSRP v1 `0000.0c07.acXX`, v2 `0000.0c9f.fXXX`; VRRP `0000.5e00.01XX`; GLBP `0007.b400.XXYY` | [T-L42-05](../lezioni/L42_hsrp_vrrp.md#t-l42-05) |
+| FHRP timers | HSRP hello 3 s, hold 10 s; VRRP advertisement every 1 s; default priority 100 (in HSRP you choose from 1 to 255) | [T-L42-05](../lezioni/L42_hsrp_vrrp.md#t-l42-05) |
 | EtherType | IPv4 `0x0800`, ARP `0x0806`, IPv6 `0x86DD`, 802.1Q tag `0x8100` | [11.3](../lezioni/L11_ethernet_frame_mac.md#l11_3) |
 
 <a id="b_12"></a>

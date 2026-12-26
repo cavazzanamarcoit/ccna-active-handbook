@@ -719,7 +719,7 @@ It is the principle of **prediction**: answering before you have the answer. It 
 - Cisco Networking Academy, Packet Tracer online help, *Realtime Mode*, <https://tutorials.ptnetacad.net/help/default/mode_realtime.htm>: *Fast Forward Time*.
 - J. Postel, *Internet Control Message Protocol*, RFC 792, 1981: the Echo Request and Echo Reply messages used by ping.
 - *Special-Purpose IP Address Registries*, RFC 6890, 2013: 127.0.0.0/8 as the loopback block.
-- Microsoft, documentation for the `ipconfig` and `ping` commands; manual pages `ip(8)` and `ping(8)` for Linux; `ipconfig(8)` for macOS; `ipconfig(8)` for macOS: → source not yet confirmed.
+- Microsoft, documentation for the `ipconfig` and `ping` commands; manual pages `ip(8)` and `ping(8)` for Linux; `ipconfig(8)` for macOS; `ipconfig(8)` for macOS (source code published by Apple):.
 
 The outputs are examples made for this lesson: the addresses, times, and adapter names on your computer will be different.
 

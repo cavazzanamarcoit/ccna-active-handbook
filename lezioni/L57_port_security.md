@@ -475,7 +475,7 @@ On some switches, the phone's MAC address can also be learned in the data VLAN, 
 
 In [30.2](L30_stp.md#l30_2) you saw what a **broadcast storm** is: a loop of cables, frames that circulate endlessly, switches and PCs overwhelmed. STP prevents loops between switches, but it does not prevent everything: a faulty network card that floods the network with broadcasts, a loop created with an unmanaged switch under a desk, software gone haywire.
 
-**Storm control** sets a ceiling. For each port, and for each type of traffic (broadcast, multicast, unicast), it measures the **incoming** traffic **every second**. If the traffic exceeds the threshold, it reacts. Watch out: on the Catalyst 9300, `storm-control unicast` counts all unicast traffic, including normal traffic; to limit only unknown unicast (L12), there is the keyword `unknown-unicast`.
+**Storm control** sets a ceiling. For each port, and for each type of traffic (broadcast, multicast, unicast), it measures the **incoming** traffic **every second**. If the traffic reaches the threshold, it reacts. Watch out: on the Catalyst 9300, `storm-control unicast` counts all unicast traffic, including normal traffic; to limit only unknown unicast (L12), there is the keyword `unknown-unicast`.
 
 ```
 SW-STUDIO(config)# interface GigabitEthernet1/0/7
@@ -496,7 +496,7 @@ Interface  Filter State   Upper        Lower        Current
 Gi1/0/7    Forwarding         5.00%        3.00%        0.12%
 ```
 
-*Filter State* `Forwarding` means “below the threshold, everything forwarded”; during a storm it becomes `Blocking`. *Current* is the current level of that type of incoming traffic. When the threshold is crossed, you find a message like this in the log:
+*Filter State* `Forwarding` means “below the threshold, everything forwarded”; during a storm it becomes `Blocking`. *Current* is the current level of that type of incoming traffic. When the threshold is reached, you find a message like this in the log:
 
 ```
 %STORM_CONTROL-3-FILTERED: A Broadcast storm detected on Gi1/0/7. A packet filter action has been applied on the interface.
@@ -529,7 +529,7 @@ A port has `storm-control broadcast level 10.00` and no `storm-control action`. 
 
 **Correct answer: A.**
 
-- **A.** Correct: the default action is to filter the type of traffic that exceeded the threshold, until it drops back below the falling threshold (here equal to the rising one, 10%). The port stays up and the rest of the traffic gets through.
+- **A.** Correct: the default action is to filter the type of traffic that reached the threshold, until it drops back below the falling threshold (here equal to the rising one, 10%). The port stays up and the rest of the traffic gets through.
 - **B.** Err-disabled happens only with `storm-control action shutdown`.
 - **C.** The trap is added only with `action trap`, and in any case it does not replace the filter.
 - **D.** The filter works even with no action configured.
@@ -595,7 +595,7 @@ Use the file `L57_port_security.pkt`. If you do not have it: a **2960-24TT** swi
 - Step 5: `shutdown` and `no shutdown` on Fa0/2; the station can ping again, because its MAC address is the sticky one.
 - Step 7: with `copy running-config startup-config`, the sticky MAC address survives a reboot. Try reloading the switch to check.
 
-Packet Tracer simulates port security well; the messages may differ slightly from those of a real Catalyst. For storm control, the simulator's 2960 accepts only the basic form: you can type `storm-control broadcast level 50` on a port and read `show storm-control broadcast`. The second threshold, the actions, and the thresholds for multicast and unicast are not available there; to see the threshold being crossed, you need a real device.
+Packet Tracer simulates port security well; the messages may differ slightly from those of a real Catalyst. For storm control, the simulator's 2960 accepts only the basic form: you can type `storm-control broadcast level 50` on a port and read `show storm-control broadcast`. The second threshold, the actions, and the thresholds for multicast and unicast are not available there; to see the threshold being reached, you need a real device.
 
 </details>
 
@@ -745,7 +745,7 @@ Match each command with what it does.
 | 1. `errdisable recovery cause psecure-violation` | a. lists the err-disabled ports and the cause |
 | 2. `show interfaces status err-disabled` | b. automatically brings back up the ports shut down by port security |
 | 3. `clear port-security sticky interface Gi1/0/7` | c. removes the port's sticky addresses |
-| 4. `storm-control action shutdown` | d. puts the port in err-disabled when the threshold is exceeded |
+| 4. `storm-control action shutdown` | d. puts the port in err-disabled when the threshold is reached |
 
 <a id="v-l57-09"></a>
 ### V-L57-09 · review L12 · single choice
@@ -849,7 +849,7 @@ You remove the old PC's sticky MAC address (or use `clear port-security sticky i
 
 **Correct answer: B.**
 
-- **A.** The filter starts above the rising threshold (20%) and is removed only below the **falling** one (10%): 150 Mbit/s is 15%.
+- **A.** The filter starts at the rising threshold (20%) and is removed only below the **falling** one (10%): 150 Mbit/s is 15%.
 - **B.** Correct: between the two thresholds the state does not change; it stays `Blocking` until broadcast traffic drops below 10%.
 - **C.** Without `action shutdown` the port stays up.
 - **D.** Storm control filters only the configured type of traffic, here broadcast.

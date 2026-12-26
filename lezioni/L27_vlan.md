@@ -638,7 +638,7 @@ What does a switch do with a broadcast that enters through an access port in VLA
 
 - **A.** It floods it out all ports except the ingress port.
 - **B.** It sends it to the router, which decides.
-- **C.** It floods it only out the ports in VLAN 20, except the ingress port.
+- **C.** It floods it only out the ports that carry VLAN 20, except the ingress port.
 - **D.** It drops it: broadcasts do not cross VLANs.
 
 <a id="v-l27-02"></a>
@@ -666,7 +666,7 @@ What is wrong? Write the correct sequence.
 <a id="v-l27-04"></a>
 ### V-L27-04 · read an output
 
-In `show vlan brief`, the entry for VLAN 20 is `20   STOREROOM   active   Fa0/11`. You also configured Fa0/12 in VLAN 20, and its cable is unplugged. What can you conclude from the fact that Fa0/12 is missing?
+In `show vlan brief`, the entry for VLAN 20 is `20   STOREROOM   active   Fa0/11`. You typed the commands to put Fa0/12 in VLAN 20 too, and its cable is unplugged. What can you conclude from the fact that Fa0/12 is missing?
 
 - **A.** That this is normal: ports without a cable are not listed.
 - **B.** That Fa0/12 is in VLAN 20 but disabled with `shutdown`.
@@ -752,7 +752,7 @@ A PC connected to an access port in VLAN 10 sends a frame. What is in the Type f
 
 - **A.** This was the behavior without VLANs (L12): now flooding stays inside the VLAN.
 - **B.** The switch does not send broadcasts to the router for a decision, and the router does not forward them anyway.
-- **C.** Correct.
+- **C.** Correct: the access ports in VLAN 20 and, if there are any, the links between switches that carry it (trunks, L28).
 - **D.** It does not drop them: it floods them, but only inside their own VLAN.
 
 Reread [27.2](#l27_2).

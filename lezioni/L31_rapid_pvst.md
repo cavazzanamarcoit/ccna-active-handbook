@@ -800,6 +800,8 @@ Why should PortFast not be configured on the trunks between SW1, SW2, and SW3? A
 - **C.** Correct.
 - **D.** Edge is the type of a port toward an end device, not a role.
 
+Reread [31.2](#l31_2).
+
 <a id="s-v-l31-02"></a>
 ### Solution V-L31-02
 
@@ -813,7 +815,7 @@ The root has 8192, less than 24576: the macro sets **4096 less**, that is, **409
 <a id="s-v-l31-04"></a>
 ### Solution V-L31-04
 
-IOS rejects the command: the priority goes in steps of 4096, and 20000 is not a multiple of 4096. To beat SW1 (24576) you need a lower value that is also allowed: **`spanning-tree vlan 30 priority 20480`** (or less: 16384, 12288…). Alternatively, `spanning-tree vlan 30 root primary` would do the calculation by itself and would set exactly 20480.
+IOS rejects the command: the priority goes in steps of 4096, and 20000 is not a multiple of 4096. To beat SW1 (24576) you need a lower value that is also allowed: **`spanning-tree vlan 30 priority 20480`** (or less: 16384, 12288…). Alternatively, `spanning-tree vlan 30 root primary` would do the calculation by itself and would set exactly 20480. Reread [31.4](#l31_4).
 
 <a id="s-v-l31-05"></a>
 ### Solution V-L31-05
@@ -834,6 +836,8 @@ A **BPDU** arrived on `Fa0/12`, a port with BPDU Guard: someone connected a swit
 - **B.** It is the other way around: loop guard is designed for point-to-point links, that is, full duplex.
 - **C.** The root's ports are all designated: they send BPDUs, they do not wait for them.
 - **D.** Correct: these are the ports that **receive** BPDUs and must not start forwarding if the BPDUs disappear.
+
+Reread [31.7](#l31_7).
 
 <a id="s-v-l31-08"></a>
 ### Solution V-L31-08

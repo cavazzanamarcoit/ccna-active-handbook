@@ -201,8 +201,8 @@ Here is the answer to **P-L51-01**: it is **B**. The curious customer knows the 
 
 A computer tries one million passwords per second (a modest figure: with powerful graphics cards it can try many more).
 
-1. **8 random lowercase letters.** Each position has 26 possibilities: 26⁸ = 208,827,064,576 combinations. Divided by 1,000,000 per second, that is 208,827 seconds, about **58 hours**.
-2. **12 random lowercase letters.** 26¹² is about 95 million billion. At the same speed, it takes about **3,000 years**.
+1. **8 random lowercase letters.** Each position has 26 possibilities: 26⁸ = 208,827,064,576 combinations. Divided by 1,000,000 per second, that is 208,827 seconds: trying them all takes about **58 hours**.
+2. **12 random lowercase letters.** 26¹² is about 95 million billion. At the same speed, trying them all takes about **3,000 years**. (These are the maximum times: on average, the password is found halfway through.)
 3. **`workshop2026`**: this one also has 12 characters, but it is not random. It is a word followed by a year, one of the first things a dictionary attack tries: **a few seconds**.
 
 **The reasoning in brief:** length matters, but only if the characters are unpredictable. Four or five words chosen at random work well and are easy to remember.

@@ -694,7 +694,7 @@ user@automation:~/valli$ ansible-playbook -i valli.yml syslog.yml --ask-pass --l
 user@automation:~/valli$ ansible-playbook -i valli.yml syslog.yml --ask-pass
 ```
 
-With the default of 5 *forks*, Ansible works on 5 switches at a time: for the 20 switches, each task takes 4 “waves”. You can raise the value with `--forks` (or `-f`) if the control node and the network can handle it.
+With the default of 5 *forks*, Ansible works on **at most** 5 switches at a time: as soon as one finishes, the next one starts. If they all take the same time, the 20 switches amount to 4 rounds for each task. You can raise the value with `--forks` (or `-f`) if the control node and the network can handle it.
 
 <a id="es-l62-02"></a>
 **Worked example · ES-L62-02** · reading a recap that is not all green
@@ -925,7 +925,7 @@ In which of these YAML lines must the value be **put in quotes** to get the stri
 <a id="v-l62-08"></a>
 ### V-L62-08 · scenario
 
-In the Valli inventory from 62.9, how many switches does the group `stores` contain, and which names match `--limit 'sw-n02-*'`? With 5 *forks*, how many “waves” does Ansible need to run a task on the whole inventory?
+In the Valli inventory from 62.9, how many switches does the group `stores` contain, and which names match `--limit 'sw-n02-*'`? With the default number of *forks*, how many switches at most does Ansible work on at the same time? And how many rounds does a task on the whole inventory amount to, if every switch takes the same time?
 
 <a id="v-l62-09"></a>
 ### V-L62-09 · review L61 · single choice
@@ -1036,7 +1036,7 @@ Reread [T-L62-02](#t-l62-02).
 <a id="s-v-l62-08"></a>
 ### Solution V-L62-08
 
-`stores` contains **15** switches (5 stores × 3). `--limit 'sw-n02-*'` selects the three switches in store 2: `sw-n02-1.valli.example`, `sw-n02-2.valli.example`, `sw-n02-3.valli.example`. On the whole inventory (20 switches) with 5 *forks*: 20 ÷ 5 = **4** waves per task. Reread [62.9](#l62_9).
+`stores` contains **15** switches (5 stores × 3). `--limit 'sw-n02-*'` selects the three switches in store 2: `sw-n02-1.valli.example`, `sw-n02-2.valli.example`, `sw-n02-3.valli.example`. With the default of 5 *forks*, Ansible works on at most **5** switches at the same time; if they all take the same time, the 20 switches amount to 20 ÷ 5 = **4** rounds per task. In reality it does not wait for a round to end: as soon as one switch finishes, the next one starts. Reread [62.9](#l62_9).
 
 <a id="s-v-l62-09"></a>
 ### Solution V-L62-09

@@ -176,7 +176,7 @@ SNMP works in two ways.
 
 Here is the answer to **P-L47-01**: it is **B**. When interface `G0/0/2` went down, `R1-GARAGE` immediately sent a **Trap** (*linkDown*) to the panel, which turned the line red without waiting for the next round of questions. The round of questions could have fallen in that very second (**A**), but it would be a coincidence: with one round every five minutes, the delay would usually have been minutes. The panel does not read syslog messages (**C**), because the technician did not set it up to do so; and it does not send a ping every second (**D**).
 
-Here is the answer to **P-L47-02**: it is **D**. Each interface has **counters** of the bytes in and out, which only ever go up (`ifHCInOctets`, `ifHCOutOctets`). The panel reads the counter every five minutes with a Get and divides the difference by the time: this gives the average speed. An alert for every packet (**A**) would flood the network; capturing everything (**C**) would be a different and much heavier job; and the provider (**B**) has nothing to do with the garage's panel.
+Here is the answer to **P-L47-02**: it is **D**. Each interface has **counters** of the bytes in and out, which go up with every byte (`ifHCInOctets`, `ifHCOutOctets`). They normally go back to zero only if the device restarts or if they reach their maximum. The panel reads the counter every five minutes with a Get and divides the difference by the time: this gives the average speed. An alert for every packet (**A**) would flood the network; capturing everything (**C**) would be a different and much heavier job; and the provider (**B**) has nothing to do with the garage's panel.
 
 <a id="t-l47-02"></a>
 **Table 47.2 · T-L47-02** · who speaks, and to which port

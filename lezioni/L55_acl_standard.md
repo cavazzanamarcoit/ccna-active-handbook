@@ -488,7 +488,7 @@ Standard IP access list PROTECT-OFFICE
 - Look for the `remark` lines in `show running-config`: here, what matters is the entries that filter.
 - The **implicit** `deny` does not appear and has no counter. If you want to count it, write an explicit `deny any` at the bottom of an ACL that has no `permit any`.
 
-The 87 packets on entry 20 are the storeroom's attempts. If that counter stayed at zero while a tablet was trying, the ACL would be in the wrong place, in the wrong direction, or on another router. `clear access-list counters PROTECT-OFFICE` resets the counters before a test.
+The 87 packets on entry 20 come from the storeroom and were going to the office: they are the tablets' attempts, but also their **replies** to anyone trying to reach them from the office. If that counter stayed at zero while a tablet was trying, the ACL would be in the wrong place, in the wrong direction, or on another router. `clear access-list counters PROTECT-OFFICE` resets the counters before a test.
 
 **Where it is applied.** `show access-lists` does **not** tell you. You need `show ip interface` (output shortened):
 
@@ -498,6 +498,7 @@ GigabitEthernet0/0/1.10 is up, line protocol is up
   Internet address is 192.168.10.189/27
   …
   Outgoing access list is PROTECT-OFFICE
+  …
   Inbound  access list is not set
   …
 ```

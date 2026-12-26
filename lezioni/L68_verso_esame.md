@@ -2433,7 +2433,7 @@ If you were unsure, read the solutions even for the questions you got right: the
 - **D.** `BLK` with the *Altn* role is normal operation: STP is preventing the loop.
 - **E.** The root has no root port, and here Gi1/0/1 is one; also, *Root ID* and *Bridge ID* are different.
 
-*Objective 2.5.* Reread [31.4 in L31](L31_rapid_pvst.md#l31_4), [30.4 in L30](L30_stp.md#l30_4), and [30.5 in L30](L30_stp.md#l30_5).
+*Objective 2.5.* Reread [31.2](L31_rapid_pvst.md#l31_2), [31.4](L31_rapid_pvst.md#l31_4), and [31.5 in L31](L31_rapid_pvst.md#l31_5), and [30.4](L30_stp.md#l30_4) and [30.5 in L30](L30_stp.md#l30_5).
 
 <a id="s-v-l68-09"></a>
 ### Solution V-L68-09
@@ -2458,7 +2458,7 @@ You do not need a deny line: the implicit `deny` keeps everyone else out. **Comm
 - **C.** With `unreachable=1`, Ansible did not even connect.
 - **D.** A rejected command would give `failed=1`.
 
-*Objective 5.5.* Reread [62.7 in L62](L62_ansible.md#l62_7) and [62.8 in L62](L62_ansible.md#l62_8).
+*Objective 5.5.* Reread [62.8](L62_ansible.md#l62_8) and [62.9 in L62](L62_ansible.md#l62_9).
 
 <a id="s-v-l68-11"></a>
 ### Solution V-L68-11
@@ -2565,7 +2565,7 @@ The tricky point is the **giaddr**: the relay writes it **before** sending, and 
 - **C.** It covers only from 10.61.0.0 to 10.61.0.255.
 - **D.** Correct. With the /22 mask the blocks go up in steps of 4: the network starts at `10.61.0.0`. 10.61.2.0 is an address inside the block, and that is why IOS complains.
 
-*Objective 3.2.* Reread [37.5 in L37](L37_statiche_ipv4.md#l37_5) and [15.7 in L15](L15_subnetting_1.md#l15_7).
+*Objective 3.2.* Reread [37.2 in L37](L37_statiche_ipv4.md#l37_2) and [15.7 in L15](L15_subnetting_1.md#l15_7).
 
 <a id="s-v-l68-19"></a>
 ### Solution V-L68-19
@@ -2714,7 +2714,7 @@ Loss: −2.3 − (−19.8) = **17.5 dB**. The signal is 5.4 dB short of the rece
 - **C.** The switch needs it to route between networks, but it does not change what kind of port this is: the command would still be rejected.
 - **D.** It creates an SVI, the logical interface of VLAN 24. The physical port would still be Layer 2.
 
-*Objective 2.1.* Reread [35.2 in L35](L35_primo_router.md#l35_2) and [36.5 in L36](L36_inter_vlan.md#l36_5).
+*Objective 2.1.* Reread [36.5 in L36](L36_inter_vlan.md#l36_5).
 
 <a id="s-v-l68-31"></a>
 ### Solution V-L68-31
@@ -2786,7 +2786,7 @@ Loss: −2.3 − (−19.8) = **17.5 dB**. The signal is 5.4 dB short of the rece
 - **C.** Correct. For example, with sequence number 5. The **first match** decides: right now entry 10 lets everything through, and entry 20 has zero matches.
 - **D.** It would check the **source** port, which on the client is a temporary one. The destination port is already in the right place.
 
-*Objective 4.6.* Reread [56.2 in L56](L56_acl_estese.md#l56_2) and [55.7 in L55](L55_acl_standard.md#l55_7).
+*Objective 4.6.* Reread [55.2](L55_acl_standard.md#l55_2) and [55.7 in L55](L55_acl_standard.md#l55_7), and [56.2 in L56](L56_acl_estese.md#l56_2).
 
 <a id="s-v-l68-37"></a>
 ### Solution V-L68-37
@@ -2828,7 +2828,7 @@ A **filtered** service usually leaves the SYNs without a reply. Here there is a 
 - **C.** The /26 matches the router's. With a wider mask, the PC would think that addresses behind the router are local too.
 - **D.** Correct. With the /26, the PC is on the `10.44.6.64` network, which goes from .64 to .127. The address .62 is in the previous block, so the PC cannot reach it directly.
 
-*Objective 1.3.* Reread [23.6 in L23](L23_client.md#l23_6) and [13.5 in L13](L13_ipv4.md#l13_5).
+*Objective 1.3.* Reread [13.5 in L13](L13_ipv4.md#l13_5), [15.6 in L15](L15_subnetting_1.md#l15_6), and [23.6 in L23](L23_client.md#l23_6).
 
 <a id="s-v-l68-40"></a>
 ### Solution V-L68-40
@@ -3015,7 +3015,7 @@ A **filtered** service usually leaves the SYNs without a reply. Here there is a 
 - **D.** 50 is an **IP protocol** number, like 6 for TCP: it is not a port.
 - **E.** Correct. In tunnel mode, the original IP header is inside the encrypted part.
 
-*Objective 4.5.* Reread [59.4 in L59](L59_vpn_ipsec.md#l59_4) and [59.5 in L59](L59_vpn_ipsec.md#l59_5).
+*Objective 4.5.* Reread [59.4 in L59](L59_vpn_ipsec.md#l59_4).
 
 <a id="s-v-l68-55"></a>
 ### Solution V-L68-55
@@ -3219,7 +3219,7 @@ The last line is the one that **turns on** port security: without it, the others
 
 **Common mistake:** stopping at the entry that seems to be about the service, without reading the ones before it.
 
-*Objective 4.6.* Reread [56.2 in L56](L56_acl_estese.md#l56_2) and [56.3 in L56](L56_acl_estese.md#l56_3).
+*Objective 4.6.* Reread [55.2 in L55](L55_acl_standard.md#l55_2) and [56.4 in L56](L56_acl_estese.md#l56_4).
 
 <a id="s-v-l68-70"></a>
 ### Solution V-L68-70
@@ -3462,7 +3462,7 @@ In real life, a table like this almost always points to an addressing mistake: a
 - **C.** Correct. The ARP request is a broadcast, so it stays in the VLAN of the port. If the new wall jack is in another VLAN, the gateway of VLAN 40 does not hear it.
 - **D.** The PC has not got as far as asking for a name: it does not even have the gateway's MAC address.
 
-*Objective 2.4.* Reread [20.3 in L20](L20_arp.md#l20_3) and [65.6 in L65](L65_troubleshooting.md#l65_6).
+*Objective 2.4.* Reread [20.3 in L20](L20_arp.md#l20_3), [27.5 in L27](L27_vlan.md#l27_5), and [65.6 in L65](L65_troubleshooting.md#l65_6).
 
 <a id="s-v-l68-89"></a>
 ### Solution V-L68-89
@@ -3567,7 +3567,7 @@ In real life, a table like this almost always points to an addressing mistake: a
 - **C.** With different speeds the link would stay down, and here it is `up/up`.
 - **D.** Correct. With the same duplex at both ends, late collisions show that the signal takes too long to travel along the cable; the CRC errors and the move of the control unit confirm it.
 
-*Objective 1.1.* Reread [26.5 in L26](L26_interfacce.md#l26_5) and [9.3 in L09](L09_rame.md#l09_3).
+*Objective 1.1.* Reread [26.5](L26_interfacce.md#l26_5) and [26.7 in L26](L26_interfacce.md#l26_7), and [9.3 in L09](L09_rame.md#l09_3).
 
 <a id="s-v-l68-97"></a>
 ### Solution V-L68-97
@@ -3730,7 +3730,7 @@ With the default timers (hello 3 s, hold 10 s), the interruption lasts about ten
 - **D.** A /20 covers 16 values of the third octet: it ends at `10.75.79.255`.
 - **E.** Correct. The brackets show the administrative distance, 110, and the metric, 12.
 
-*Objective 3.1.* Reread [34.3 in L34](L34_router_decide.md#l34_3) and [39.5 in L39](L39_ospf.md#l39_5).
+*Objective 3.1.* Reread [34.3 in L34](L34_router_decide.md#l34_3), [39.5](L39_ospf.md#l39_5), and [39.10 in L39](L39_ospf.md#l39_10).
 
 <a id="s-v-l68-110"></a>
 ### Solution V-L68-110

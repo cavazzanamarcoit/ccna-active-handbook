@@ -531,8 +531,8 @@ HSRP failover: R2 no longer hears R1's hellos, waits for the hold time, becomes 
 
 Now the technician asks you to open a website on the laptop. It does not work. And the body shop does not respond either. Did the test go wrong? No: it is the **way the network is built**. The provider's box and the link to the body shop are connected **only to R1** (F-L42-02). HSRP protected the **first hop**, the VLANs' gateway; it cannot invent an Internet exit that R2 does not have. Before you talk to Marta about it, make an honest list of what works and what does not.
 
-<a id="t-l42-05"></a>
-**Table 42.4 · T-L42-05** · the garage with R1 off
+<a id="t-l42-04"></a>
+**Table 42.4 · T-L42-04** · the garage with R1 off
 
 | Service | With R1 off | Why |
 | --- | --- | --- |
@@ -546,7 +546,7 @@ Much more keeps working than on that Friday in February, but not “everything�
 
 The technician reconnects R1's power. After it boots (a few minutes), R1 joins the groups and hears R2 active with priority 100. Since it has priority 110 and **preempt**, it takes the role back. Meanwhile the ping usually loses very few packets, or none: this handover is planned, and the two routers arrange it with a dedicated message instead of waiting for the hold time. `show standby brief` on R1 looks as it did in 42.5 again.
 
-> **In the real world · What if only the exit fails?** If the link between R1 and the provider's box breaks, R1 is alive and stays active: the gateway works, but it carries the traffic to a dead exit. HSRP can **track** the state of an interface or a route and lower the router's priority when the exit goes down, so that the other router becomes active. It would not help at the garage, because R2 does not have an exit of its own; in a network with two exits it is standard practice. Another common precaution is `standby 10 preempt delay minimum 60`: R1 waits one minute after booting before it takes the role back, to give everything else (routing, trunks) time to be ready.
+> **In the real world · What if only the exit fails?** If the link between R1 and the provider's box breaks, R1 is alive and stays active: the gateway works, but it carries the traffic to a dead exit. HSRP can **track** the state of an interface or a route and lower the router's priority when the exit goes down. Two things are needed for the other router to take its place: the priority must drop **below** the other router's, and the other router must have **preempt**. Without preempt it would stay on standby, because the first router is still alive and sending its hellos. It would not help at the garage, because R2 does not have an exit of its own; in a network with two exits it is standard practice. Another common precaution is `standby 10 preempt delay minimum 60`: R1 waits one minute after booting before it takes the role back, to give everything else (routing, trunks) time to be ready.
 
 <a id="q-l42-05"></a>
 **Stop and try · Q-L42-05** · *single choice*
@@ -640,8 +640,8 @@ Which conclusion is right?
 
 **GLBP**, just so that you recognize it. HSRP and VRRP leave the backup router watching: only one router per group does the work. **GLBP**, from Cisco, puts them all to work. One router in the group, the **AVG** (*Active Virtual Gateway*), replies to ARP requests for the VIP by giving different virtual MAC addresses to different PCs, each belonging to a different router (the **AVFs**, *Active Virtual Forwarders*, up to four). This way the traffic is **shared** among the routers. GLBP's virtual MAC addresses start with `0007.b400`. With HSRP and VRRP you can get a similar but rougher effect: several groups, each with a different active router (for example, R1 active for VLANs 10 and 30, R2 for VLAN 20).
 
-<a id="t-l42-04"></a>
-**Table 42.5 · T-L42-04** · the three FHRPs compared
+<a id="t-l42-05"></a>
+**Table 42.5 · T-L42-05** · the three FHRPs compared
 
 | | HSRP | VRRP | GLBP |
 | --- | --- | --- | --- |
@@ -948,7 +948,7 @@ On R2 the group is **`2`** instead of **`20`**. The two routers are in different
 <a id="s-v-l42-07"></a>
 ### Solution V-L42-07
 
-**False.** R1 is still alive in the VLANs, so it stays **active**: the PCs keep delivering their traffic to it, and that traffic no longer has an exit. And even if R2 became active, at the garage R2 **does not have** a link to the provider's box. Networks with two exits use interface **tracking** to lower the active router's priority when the exit goes down. Reread [42.6](#l42_6).
+**False.** R1 is still alive in the VLANs, so it stays **active**: the PCs keep delivering their traffic to it, and that traffic no longer has an exit. And even if R2 became active, at the garage R2 **does not have** a link to the provider's box. Networks with two exits use interface **tracking** to lower the active router's priority below the other router's when the exit goes down; the other router must have **preempt**, otherwise it stays on standby. Reread [42.6](#l42_6).
 
 <a id="s-v-l42-08"></a>
 ### Solution V-L42-08

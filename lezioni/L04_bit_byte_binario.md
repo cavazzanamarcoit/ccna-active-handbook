@@ -427,7 +427,7 @@ If you wrote just `1010.0.0.1`, the value is right but the format is not: each o
 ---
 
 <a id="l04_7"></a>
-## 4.7 Eight numbers to know by heart
+## 4.7 Eight numbers to recognize at a glance
 
 In subnetting (L15) you will keep running into a small group of numbers. They are the octets made of **ones on the left, one after another, followed by zeros**. It pays to recognize them at a glance.
 

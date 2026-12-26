@@ -168,7 +168,7 @@ Notice something that is confusing at first: in OSPF, it is the **interface** th
 
 | Role | What it is | In the lab |
 | --- | --- | --- |
-| **Internal router** | all its OSPF interfaces are in a single area | `R3-LAB` (area 1) |
+| **Internal router** | all its OSPF interfaces are in a single area | `R3-LAB` (area 1), `R1-GARAGE` (area 0) |
 | **Backbone router** | at least one interface in area 0 | `R1-GARAGE`, `R-BODYSHOP` |
 | **ABR** (*Area Border Router*) | interfaces in two or more areas, one of which is area 0 | `R-BODYSHOP` |
 | **ASBR** (*Autonomous System Boundary Router*) | brings into OSPF routes that come **from outside** OSPF | `R1-GARAGE`, which advertises the default route |

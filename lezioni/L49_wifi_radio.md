@@ -340,7 +340,7 @@ The 13 channels of the 2.4 GHz band: centers 5 MHz apart, slices 20–22 MHz wid
 
 At **5 GHz** the channels are numbered so that each 20 MHz channel does **not** overlap its neighbors: 36, 40, 44, 48, then 52–64, then 100–140 (the center of channel n is at 5,000 + 5 × n MHz: channel 36 is at 5,180 MHz). In Europe there are about **19** channels of 20 MHz; the exact number depends on the country (in the United States, channels 149 and up are used too). The limits are different as well: in Europe channels 36 to 64 are meant for **indoor** use, up to 200 mW; channels 100 to 140 can also be used **outdoors**, with more power. On many channels (52 to 140 in Europe) the access point has to listen for **radar** (weather, airports, ships) and, if it hears any, change channel: this is **DFS** (*Dynamic Frequency Selection*). For a client, it means a brief interruption now and then.
 
-At **6 GHz** there is new space, used only by the most recent devices (Wi-Fi 6E and 7). In Europe the lower part is open today, from 5,945 to 6,425 MHz: **24 channels** of 20 MHz. In the United States the band goes up to 7,125 MHz (59 channels of 20 MHz). The future of the upper part in Europe is **still under discussion**, between Wi-Fi and mobile networks: this can change, so check it when you read this. At 6 GHz, ordinary APs in Europe may be used only **indoors**, at reduced power (200 mW); outdoors, only very low power devices (25 mW) are allowed. At 6 GHz only the most modern security is allowed (WPA3, L51).
+At **6 GHz** there is new space, used only by the most recent devices (Wi-Fi 6E and 7). In Europe the lower part is open today, from 5,945 to 6,425 MHz: **24 channels** of 20 MHz. In the United States the band goes up to 7,125 MHz (59 channels of 20 MHz). The future of the upper part in Europe is **still under discussion**, between Wi-Fi and mobile networks: this can change, so check it when you read this. At 6 GHz, ordinary APs in Europe may be used only **indoors**, at reduced power (200 mW); outdoors, only very low power devices (25 mW) are allowed. At 6 GHz only the most modern security is allowed: WPA3 or, for networks without a password, Enhanced Open (L51).
 
 ### Channel width
 
@@ -405,12 +405,12 @@ Three BSSs form one ESS: the same SSID on three APs, each with its own BSSID and
 <a id="q-l49-04"></a>
 **Stop and try · Q-L49-04** · *single choice*
 
-On your laptop you see two networks from the same AP: `Rossi-Staff` with BSSID `…:4e:21:a1` and `Rossi-Customers` with BSSID `…:4e:21:a2`. What does this tell you?
+On your laptop you see two networks: `Rossi-Staff` with BSSID `…:4e:21:a1` and `Rossi-Customers` with BSSID `…:4e:21:a2`. What is the most likely explanation?
 
-- **A.** That they are two different access points.
-- **B.** That the two networks form an ESS.
-- **C.** That it is a single AP transmitting two SSIDs, each with its own BSSID.
-- **D.** That there is a MAC address conflict.
+- **A.** They are two different access points.
+- **B.** The two networks form an ESS.
+- **C.** It is a single AP transmitting two SSIDs, each with its own BSSID.
+- **D.** There is a MAC address conflict.
 
 <details>
 <summary>Feedback</summary>

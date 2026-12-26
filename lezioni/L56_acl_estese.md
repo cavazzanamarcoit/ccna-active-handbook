@@ -693,7 +693,7 @@ ip access-list extended GUEST-IN
  30 permit ip 192.168.10.0 0.0.0.127 any
 ```
 
-`192.168.10.0 0.0.1.255` covers `192.168.10.0`–`192.168.11.255` in a single entry (it is a `/23`). The guest can open the page on `198.51.100.38`, but cannot ping the server `.170`, the office PC, or their **own gateway** `.1`, which is also in the `/23`. If you want to allow ping to the gateway, add an entry before 20: `permit icmp 192.168.10.0 0.0.0.127 host 192.168.10.1 echo`. At the real garage, the DNS server that guests receive is R1's address in their VLAN, `192.168.10.125` (L44), which is also in the `/23`: so you also need, before entry 20, `permit udp 192.168.10.0 0.0.0.127 host 192.168.10.125 eq domain`. Forgetting it is exactly the “blocks too much” problem from 56.7.
+`192.168.10.0 0.0.1.255` covers `192.168.10.0`–`192.168.11.255` in a single entry (it is a `/23`). The guest can open the page on `198.51.100.38`, but cannot ping the server `.170`, the office PC, or their **own gateway** `.1`, which is also in the `/23`. If you want to allow ping to the gateway, add an entry before 20: `permit icmp 192.168.10.0 0.0.0.127 host 192.168.10.1 echo`. At the real garage, the DNS server that guests receive is R1's address in their VLAN, `192.168.10.125` (L44), which is also in the `/23`: so you also need, before entry 20, `permit udp 192.168.10.0 0.0.0.127 host 192.168.10.125 eq domain` and the same entry with `tcp`, for large responses. Forgetting them is exactly the “blocks too much” problem from 56.7.
 
 </details>
 
@@ -703,6 +703,7 @@ ip access-list extended GUEST-IN
 R1-GARAGE(config)# ip access-list extended GUEST-IN
 R1-GARAGE(config-ext-nacl)# 10 permit udp any any eq bootps
 R1-GARAGE(config-ext-nacl)# 15 permit udp 192.168.10.0 0.0.0.127 host 192.168.10.125 eq domain
+R1-GARAGE(config-ext-nacl)# 16 permit tcp 192.168.10.0 0.0.0.127 host 192.168.10.125 eq domain
 R1-GARAGE(config-ext-nacl)# 20 deny ip 192.168.10.0 0.0.0.127 192.168.10.0 0.0.1.255
 R1-GARAGE(config-ext-nacl)# 30 permit ip 192.168.10.0 0.0.0.127 any
 R1-GARAGE(config-ext-nacl)# exit
@@ -1015,7 +1016,7 @@ Reread [43.4 in L43](L43_dhcpv4.md#l43_4).
 | K-L56-06 | What does `established` recognize? | TCP segments with ACK or RST set (responses) |
 | K-L56-07 | How do you insert an entry between 10 and 20 in a named ACL? | In the ACL's mode, `15 permit …` |
 | K-L56-08 | Commands for checking an ACL? | `show access-lists`, `show ip interface` |
-| K-L56-09 | Three “invisible” services that an ACL often forgets? | DNS (UDP 53), DHCP (UDP 67), ICMP |
+| K-L56-09 | Three “invisible” services that an ACL often forgets? | DNS (UDP 53, and TCP 53 for large responses), DHCP (UDP 67), ICMP |
 | K-L56-10 | IPv6 ACL: how do you apply it? What does it permit implicitly? | `ipv6 traffic-filter NAME in/out`; `nd-ns` and `nd-na`, but not on all platforms |
 
 ---

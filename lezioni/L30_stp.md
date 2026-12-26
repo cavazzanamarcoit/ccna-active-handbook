@@ -806,7 +806,7 @@ Short: 19 + 4 + 4 = **27**. Long: 200,000 + 20,000 + 20,000 = **240,000**. Rerea
 <a id="s-v-l30-05"></a>
 ### Solution V-L30-05
 
-**False.** The **root** has no root port: it is itself the destination, and all its active ports are designated. Every **other** switch has exactly one.
+**False.** The **root** has no root port: it is itself the destination, and all its active ports are designated. Every **other** switch has exactly one. Reread [30.5](#l30_5) and [30.6](#l30_6).
 
 <a id="s-v-l30-06"></a>
 ### Solution V-L30-06
@@ -816,7 +816,7 @@ Root: the switch with MAC address `5c5a.c7d1.8a00`, that is, **SW1**, with prior
 <a id="s-v-l30-07"></a>
 ### Solution V-L30-07
 
-**1–c, 2–d, 3–b, 4–a.**
+**1–c, 2–d, 3–b, 4–a.** Reread [30.7](#l30_7).
 
 <a id="s-v-l30-08"></a>
 ### Solution V-L30-08

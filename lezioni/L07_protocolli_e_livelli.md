@@ -153,7 +153,7 @@ The networks we use every day follow the **TCP/IP model**, named after its two m
 | No. | Layer | What it does | Example protocols | Typical device | In the mail analogy |
 | --- | --- | --- | --- | --- | --- |
 | 5 | **Application** | The content and the “conversation” between programs | HTTP (web), DNS (names), SMTP (email) | — (the hosts) | The letter with the order |
-| 4 | **Transport** | Delivers to the right **program**; if needed, recovers lost pieces | TCP, UDP | — (the hosts) | The envelope marked “Attention: purchasing department” |
+| 4 | **Transport** | Delivers to the right **program**; with TCP, also recovers lost pieces | TCP, UDP | — (the hosts) | The envelope marked “Attention: purchasing department” |
 | 3 | **Network** | **IP** addresses and the path **between networks** | IP (IPv4, IPv6) | **Router** | The package with the warehouse address |
 | 2 | **Data link** | Delivers to a neighbor **on the same local network**; **MAC** addresses | Ethernet, Wi-Fi | **Switch**, access point | The van's label, good for one stage of the trip |
 | 1 | **Physical** | The bits as signals: voltages, light, radio waves | The “physical” parts of Ethernet and Wi-Fi | Cables, connectors, fibers | The road the van drives on |

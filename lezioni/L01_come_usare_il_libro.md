@@ -86,7 +86,7 @@ You do **not** need to:
 <a id="l01_3"></a>
 ## 1.3 How a lesson is built
 
-All the lessons have the same structure. It helps to know it from the start: you will always know where you are and why each piece is there.
+Almost all the lessons have the same structure (the most different one is L68, which is a practice exam). It helps to know it from the start: you will always know where you are and why each piece is there.
 
 <a id="f-l01-01"></a>
 **Figure 1.1**

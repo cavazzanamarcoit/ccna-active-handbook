@@ -519,7 +519,7 @@ Be careful with the `reload` question, if it appears: if you answer `yes`, IOS *
 <a id="q-l24-05"></a>
 **Stop and try · Q-L24-05** · *single choice*
 
-You have been configuring the switch for an hour and have never saved. You type `reload` and answer `no` to the question `Save? [yes/no]`. What happens?
+You have been configuring the switch for an hour without saving. You type `reload` and answer `no` to the question `Save? [yes/no]`. What happens?
 
 - **A.** The switch restarts with all the changes from the last hour.
 - **B.** The switch restarts with the last saved configuration, without the changes from the last hour.

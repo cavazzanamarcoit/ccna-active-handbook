@@ -21,7 +21,7 @@
 ---
 
 <a id="l52_1"></a>
-## 52.1 Five people, one message: “The Internet isn't working”
+## 52.1 Five people, one message: “The network isn't working”
 
 The garage can wait today. A network consultant, a friend of the technician, runs the network at **Ponte Vecchio Coworking** (a fictional case) and asks you to come along one Monday morning. By half past nine, there are already five problem reports.
 

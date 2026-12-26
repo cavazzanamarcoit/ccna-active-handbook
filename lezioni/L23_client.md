@@ -591,10 +591,10 @@ Because the DHCP server does not know about addresses entered by hand. If the pr
 
 - **A.** For a listening server you would see `LISTENING`, and a server's local port is usually a well-known one, not 52011.
 - **B.** Correct: ephemeral local port, remote port 443, state `ESTABLISHED`.
-- **C.** It is a TCP line, with a state: UDP has no states.
+- **C.** It is a TCP line: `ESTABLISHED` is the state of a connection, and UDP does not open connections. (On Linux, a UDP line can show `ESTAB`, but it does not mean a real connection.)
 - **D.** `ESTABLISHED` means open.
 
-Reread [22.2 in L22](L22_tcp_udp.md#l22_2).
+Reread [22.2 in L22](L22_tcp_udp.md#l22_2) and [22.7 in L22](L22_tcp_udp.md#l22_7).
 
 <a id="s-v-l23-09"></a>
 ### Solution V-L23-09

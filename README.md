@@ -1,6 +1,6 @@
 # CCNA Active Handbook
 
-**Accademia Attiva** · version 0.9.1 in English · December 2026
+**Accademia Attiva** · version 0.9.2 in English · December 2026
 
 A free book that takes you from zero to the **CCNA 200-301 v2.0** exam. You follow the network of Rossi's Garage as it grows: from three computers and a box from the provider to several sites, Wi-Fi, security, and automation.
 
@@ -27,7 +27,7 @@ You can download the PDF and the EPUB from [Releases](https://github.com/cavazza
 
 ## Where it stands
 
-This is version **0.9.1**: the text is complete, and we are looking for readers to put it to the test.
+This is version **0.9.2**: the text is complete, and we are looking for readers to put it to the test.
 
 - **Artificial intelligence.** The text, figures, and questions were prepared, checked, and translated with the help of AI, comparing them with 600 recorded sources. No human expert has yet reviewed them in full.
 - **Labs.** They have not been run on real devices or in Packet Tracer: configurations and results were simulated with programs or checked against the documentation. If your output is different, trust what you see.
@@ -162,7 +162,7 @@ Found a mistake? [Here is how to report it](CONTRIBUTING.md): it is the most use
 
 © 2026 Accademia Attiva. The text and figures are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en): you may share and adapt them if you give credit, for noncommercial purposes and under the same license. The full text is in [LICENSE](LICENSE).
 
-Suggested citation: *CCNA Active Handbook*, Accademia Attiva, version 0.9.1, 2026, CC BY-NC-SA 4.0.
+Suggested citation: *CCNA Active Handbook*, Accademia Attiva, version 0.9.2, 2026, CC BY-NC-SA 4.0.
 
 ## Trademarks
 

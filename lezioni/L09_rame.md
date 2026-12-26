@@ -330,7 +330,7 @@ Marta wants a PC at the far end of the storeroom. The provider's box, with its s
 <details>
 <summary>Solution</summary>
 
-A single copper cable **will not do**: 120 m is over the 100 m limit, whatever the category.
+A single copper cable **will not do**: 120 m is over the 100 m limit, and no category goes further.
 
 Possible solutions:
 
@@ -495,7 +495,7 @@ Watch out, though: the ports on a Cisco router are **shut down** by default. In 
 <a id="s-v-l09-04"></a>
 ### Solution V-L09-04
 
-**False.** The **100 m** limit applies to Ethernet over twisted-pair copper whatever the category, and at lower speeds too. A better category allows higher speeds within the 100 m, not longer distances.
+**False.** No category carries Ethernet over twisted-pair copper beyond **100 m**, not even at lower speeds. A better category allows higher speeds, not longer distances. In fact, at the highest speeds the distance can be shorter: Cat8 at 25 and 40 Gbit/s stops at 30 m.
 
 <a id="s-v-l09-05"></a>
 ### Solution V-L09-05

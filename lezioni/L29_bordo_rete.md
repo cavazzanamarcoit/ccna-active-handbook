@@ -802,7 +802,7 @@ Gi1/0/17  static on         30.0    Ieee PD             3     30.0
 Gi1/0/18  off    off        0.0     n/a                 n/a   30.0
 ```
 
-Which port will **not** supply power even if you connect a PoE device to it, because of the way it is configured?
+Which port will **not** supply power even if you connect a working PoE device to it, because of its PoE settings?
 
 - **A.** Gi1/0/7
 - **B.** Gi1/0/8
@@ -923,7 +923,7 @@ Phones: 10 × 7.0 = 70 W. Access points: 8 × 30 = 240 W. Total **310 W**: **not
 **Correct answer: D.**
 
 - **A.** Gi1/0/7 is already powering a class 4 device.
-- **B.** Gi1/0/8 is in `auto`: it is `off` only because no PD is connected; when you connect one, it will power it.
+- **B.** Gi1/0/8 is in `auto`: detection is on. It is usually `off` because no PD is connected, but the cause can also be a port in `shutdown`, the cable, or the device. Once these obstacles are gone, it will power a PD.
 - **C.** Gi1/0/17 is in `static`: it has the maximum power reserved in advance, 30 W even though the device is class 3, and it is supplying power.
 - **D.** Correct: Admin `off` means `power inline never`. No detection, no power.
 

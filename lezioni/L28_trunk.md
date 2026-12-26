@@ -667,7 +667,7 @@ Answer Marta in 5–7 lines: “With just one cable between the office and the s
 <a id="l28_v"></a>
 ## 28.10 Lesson quiz
 
-Twelve questions; the last four review L27, L11, L05, and L12. Write down how sure you are, then check in section 28.11.
+Twelve questions; the last three review L11, L05, and L12. Write down how sure you are, then check in section 28.11.
 
 <a id="v-l28-01"></a>
 ### V-L28-01 · single choice
@@ -737,7 +737,7 @@ Put in order the steps to create the trunk between SW1 and SW2 without ever pass
 A laptop connected to a wall jack in the office manages to receive traffic from all the VLANs. The port had been left in its default configuration. What has probably happened, and which commands would have prevented it?
 
 <a id="v-l28-09"></a>
-### V-L28-09 · review L27 · single choice
+### V-L28-09 · single choice
 
 `Gi0/1` on SW1 is an active trunk. Which command shows you which VLANs are **allowed** on that trunk?
 
@@ -816,7 +816,7 @@ Reread [28.4](#l28_4).
 <a id="s-v-l28-05"></a>
 ### Solution V-L28-05
 
-Port `Gi0/1` is an active trunk (`trunking`) that came up through **negotiation**: its mode is *dynamic auto* and the other side asked for the trunk. The native VLAN is the default, **1**. Following the good practices: `switchport mode trunk`, `switchport trunk native vlan 999` (the same as at the other end), `switchport trunk allowed vlan` with the list you need, `switchport nonegotiate`. Reread [28.6](#l28_6).
+Port `Gi0/1` is an active trunk (`trunking`) that came up through **negotiation**: its mode is *dynamic auto* and the other side asked for the trunk. The native VLAN is the default, **1**. Following the good practices: `switchport mode trunk`, `switchport trunk native vlan 999` (the same as at the other end), `switchport trunk allowed vlan` with the list you need, `switchport nonegotiate`. Reread [28.4](#l28_4), [28.5](#l28_5), and [28.6](#l28_6).
 
 <a id="s-v-l28-06"></a>
 ### Solution V-L28-06
@@ -845,7 +845,7 @@ The port was in a dynamic mode (*dynamic auto* or *desirable*): the laptop, usin
 - **C.** Correct: the second block, *Vlans allowed on trunk*, is the list of allowed VLANs.
 - **D.** It shows the IP address and status of the interfaces: it says nothing about allowed VLANs.
 
-Reread [27.5 in L27](L27_vlan.md#l27_5) and [28.5](#l28_5).
+Reread [28.5](#l28_5).
 
 <a id="s-v-l28-10"></a>
 ### Solution V-L28-10

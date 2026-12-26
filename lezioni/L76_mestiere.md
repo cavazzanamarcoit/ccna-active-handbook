@@ -28,7 +28,7 @@ Monday, September 4, 2028, 8:30. There is an extra desk in Marta's office.
 
 > “Three sites, four routers, four switches, phones, cameras, a controller, a management server. The technician comes two days a month. We can't go on like this.”
 
-She has hired **Sara Galli**, a systems administrator. Sara has worked for a few years at a transport company and passed the CCNA last year. She knows Linux servers well, and small-business networks less well. Marta introduces her, then turns to you: “She'll spend her first week with you.”
+She has hired **Sara Galli**, a systems administrator. Sara has worked for a few years at a transport company and passed the CCNA last year. She knows Linux servers well, and small-business networks less well. Marta introduces her, then turns to you: “She'll spend her first few weeks with you.”
 
 Sara has already read the documentation folder (L67). She has a question ready: “I saw that Marta's desk has had 802.1X in monitor mode for almost three months. Shall we finish the job?”
 
@@ -214,7 +214,7 @@ Finished? Almost. The fault is repaired; the **cause** is still there. The next 
 
 | Question | Answer |
 | --- | --- |
-| **What happened** | the phone on desk 3 was dead from 8:00 to 8:30 |
+| **What happened** | the phone on desk 3 was dead from Saturday afternoon, when it was replaced; during working hours, from 8:00 to 8:30 on Monday |
 | **Impact** | one line for half an hour; no missed calls (forwarded to Marta's cell phone) |
 | **How we noticed** | a phone call from the user. No alert |
 | **Direct cause** | the new phone's MAC was not registered on the RADIUS server |
@@ -256,7 +256,7 @@ Which of these are good **actions** for a review? Select all the correct answers
 <a id="l76_4"></a>
 ## 76.4 Documenting the why
 
-By Wednesday, Sara has already checked half of the documentation against the devices, just as you did with the graph-paper notebook ([67.1](L67_documentazione.md#l67_1)). She found two old descriptions, and corrected them with one request each. Then comes a question that no document can answer:
+By Wednesday the 27th, Sara has already checked half of the documentation against the devices, just as you did with the graph-paper notebook ([67.1](L67_documentazione.md#l67_1)). She found two old descriptions, and corrected them with one request each. Then comes a question that no document can answer:
 
 > “Why doesn't `R2-GARAGE` have IPv6? Why is the management network a /28, if it's already full? I'm not saying it's wrong. I'd like to know if I can change it.”
 
@@ -518,7 +518,7 @@ Sara asks you: “How did you learn all this, if you had never done it before?�
 - You decide based on **data** (the monitoring), not on hope. Rolling back according to the plan is the plan working.
 - After a problem, a **blameless review**: what happened, impact, cause, why the safeguards didn't work, actions with who and by when.
 - Three types of documents: **state**, **procedures**, **decisions**. The decision log tells you why, which alternatives there were, and when to review the choice.
-- Certifications last three years and are renewed **before** they expire, with an exam or with credits. The facts change: check them on the official website.
+- The CCNA and the CCNPs last three years and are renewed **before** they expire, with an exam or with credits; CCSTs earned since July 15, 2025 last five years and are renewed only with an exam. The facts change: check them on the official website.
 - No certification guarantees a job. Look at real job ads, try labs, choose the work you want to do.
 - The network does not end with the book: now you know where to start.
 

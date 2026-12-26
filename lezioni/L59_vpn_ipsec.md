@@ -121,7 +121,7 @@ There are two kinds of VPN, and they match the two requests on Marta's table.
 | Connects | two whole **networks** | one **device** to a network |
 | Who builds the tunnel | the routers (or firewalls) of the two sites | a program on the laptop (the VPN *client*) and the company's router or firewall |
 | Do users notice it? | no: the PCs do not know it exists | yes: you start the client and authenticate |
-| When it is up | always | when needed |
+| When it is up | usually always (with the old *crypto maps*, it comes up with the first traffic to protect) | when needed |
 | Typical authentication | pre-shared key or certificates, between devices | username, password, and MFA, often with RADIUS (L54) |
 | Typical protocols | IPsec | IPsec with IKEv2, or SSL/TLS |
 | At the garage | garage ↔ body shop | Marta from home |
@@ -493,7 +493,7 @@ interface: Tunnel1
 
 `READY` means that phase 1 is complete. The second command shows phase 2: **two** SAs, one inbound and one outbound, each with a number that identifies it (the *SPI*), and the counters. *encaps* counts the packets encrypted and sent, *decaps* the packets received and decrypted. If only *encaps* goes up, your packets are leaving but nothing is coming back: look for the fault on the other side or on the return path.
 
-**The test.** At 18:30, with the body shop closed, the technician disconnects the point-to-point link. After about forty seconds, the ping from Luca's PC to the server starts working again, by name too, and on R1 `show ip route 192.168.10.128` shows `Tunnel1`. Luca has his backup.
+**The test.** At 18:30, with the body shop closed, the technician tests the trickiest failure, the one **in the middle** of the path: they put a small switch between R1 and the provider's device, then unplug the cable on the provider's side. The ports on both routers stay up. After about forty seconds, the time OSPF needs to declare the neighbor dead, the ping from Luca's PC to the server starts working again, by name too, and on R1 `show ip route 192.168.10.128` shows `Tunnel1`. (If a router's port goes down instead, for example because its cable is unplugged, that router switches over at once. The other one, if its port stays up, still waits the 40 seconds. The switchover is almost immediate only if the ports on both routers go down.) Luca has his backup.
 
 > **Under the hood · GRE over IPsec.** **GRE** (*Generic Routing Encapsulation*, IP protocol 47) is a simple tunnel: it wraps almost anything, including **multicast** and therefore the messages of routing protocols, but it **does not encrypt**. Classic IPsec, configured with *crypto maps*, is the opposite: it encrypts, but it carries only **unicast** IP traffic. Together they complete each other: first GRE wraps the packet, then IPsec protects it. This is **GRE over IPsec**. Because GRE has already created the outer header, IPsec can be used in **transport** mode, which saves bytes. The `Tunnel1` interface above, a *VTI* (*Virtual Tunnel Interface*), is a more modern alternative: it also carries multicast, with no need for GRE.
 
@@ -576,7 +576,7 @@ An (invented) engineering firm has two offices and ten employees. For each need,
 <details>
 <summary>Solution</summary>
 
-1. **Site-to-site IPsec** (ESP, tunnel mode): it connects the networks, is always up, and is transparent to users.
+1. **Site-to-site IPsec** (ESP, tunnel mode): it connects the networks, is usually always up, and is transparent to users.
 2. **SSL/TLS remote access** with a client: it uses TCP 443, which is hardly ever blocked. IPsec with UDP 500 and 4500 might not get through.
 3. **GRE over IPsec**: GRE carries OSPF's multicast, and IPsec protects it.
 4. **No**: AH **does not encrypt**, and it does not work with NAT, because changing the address breaks the integrity check. Use **ESP** with NAT-T.

@@ -1174,7 +1174,7 @@ logging host 192.168.10.234
 
 After this come the same SNMP, AAA, and line blocks as on R-TIRES, with an identical `MGMT-VTY` (its IPv6 counterpart is not needed: the switch has no IPv6 addresses). The source interface is `Vlan99`. DAI is turned on last, when the trusted ports and the ARP ACLs are already in place.
 
-**At the garage, step 1: the ACLs, on R1-GARAGE and, identical, on R2-GARAGE.** Start with `show access-lists`: the new line must land **before** the final `permit`. Today `STOREROOM-IN` contains lines 5, 10, 15 (the printer's, from L63), 20, and 30; `GUEST-IN` contains 10, 15, 20, and 30. In both, 25 is free:
+**At the garage, step 1: the ACLs, on R1-GARAGE and, identical, on R2-GARAGE.** Start with `show access-lists`: the new line must land **before** the final `permit`. Today `STOREROOM-IN` contains lines 5, 10, 15 (the printer's, from L63), 20, and 30; `GUEST-IN` contains 10, 15, 16, 20, and 30. In both, 25 is free:
 
 ```
 ip access-list extended STOREROOM-IN

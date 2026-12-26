@@ -299,7 +299,7 @@ A switch has 5 ports in use: four have a PC each, and the fifth has an old hub w
 <details>
 <summary>Feedback</summary>
 
-**Five**: one for each cable connected to the switch. The hub's 3 PCs and the switch port the hub is connected to form **one** domain together, because the hub repeats everything to everyone. If you answered 7 (one per PC), you counted the hub as if it were a switch.
+**Five**: one for each cable connected to the switch. The hub's 3 PCs and the switch port the hub is connected to form **one** domain together, because the hub repeats everything to everyone. If you answered 7, you counted one domain per PC; if you answered 8, you counted every cable, as if the hub were a switch.
 
 </details>
 
